@@ -1,139 +1,90 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=1200">
-<title>Bemobi (BMOB3) · Private Equity Thesis on a Page</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=800">
+<title>Bemobi (BMOB3) · Private Equity Thesis</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{width:1200px;height:1500px;font-family:Arial,Helvetica,sans-serif;color:#000;background:#fff;overflow:hidden}
-.hdr{position:relative;height:190px;padding:26px 48px 0;color:#fff;overflow:hidden;
-  background:linear-gradient(118deg,#0b0636 0%,#170a6e 38%,#2a12b8 70%,#4a2cf2 100%)}
-.hdr .sh1{position:absolute;right:-60px;top:-40px;width:520px;height:330px;background:rgba(120,100,255,.28);transform:skewX(-22deg)}
-.hdr .sh2{position:absolute;right:120px;top:34px;width:84px;height:46px;background:#4a1af5;transform:skewX(-14deg)}
-.hdr .sh3{position:absolute;right:86px;top:90px;width:84px;height:46px;background:rgba(170,150,255,.75);transform:skewX(-14deg)}
-.hdr img{height:30px;display:block;margin-bottom:16px;position:relative}
-.kick{font-size:13px;letter-spacing:2px;text-transform:uppercase;opacity:.8;position:relative}
-.ttl{font-size:33px;font-weight:700;line-height:1.12;margin:8px 0 9px;position:relative;max-width:920px}
-.sub{font-size:15.5px;line-height:1.35;opacity:.92;position:relative;max-width:900px}
-.wrap{padding:18px 48px 0}
-.tiles{display:flex;gap:10px}
-.tile{flex:1;border:2px solid #0400FF;padding:9px 6px 8px;text-align:center;height:86px}
-.tile.on{background:#0400FF;color:#fff}
-.tl{font-size:13px;color:#404040} .on .tl,.on .ts{color:#fff}
-.tv{font-size:27px;font-weight:700;color:#0400FF;margin:3px 0 2px} .on .tv{color:#fff}
-.ts{font-size:12px;color:#404040;line-height:1.2}
-.row{display:flex;gap:44px;margin-top:16px}
-.col{flex:1;min-width:0}
-h3{font-size:19px;color:#00A1E2;font-weight:700}
-.cs{font-size:13px;font-weight:700;margin:3px 0 10px;color:#000}
-.hb{display:flex;align-items:center;height:23px}
-.hbl{width:196px;font-size:12.5px;color:#404040}
-.hbt{height:17px;display:inline-block}
-.hbv{font-size:13px;font-weight:700;margin-left:7px}
-.callout{border-left:4px solid #0400FF;padding:3px 0 3px 10px;margin-top:9px;font-size:13px;line-height:1.35;color:#000}
-.callout b{color:#0400FF}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
-.st{border-top:1px solid #D8D9D8;padding-top:5px}
-.st .v{font-size:21px;font-weight:700;color:#0400FF}
-.st .l{font-size:12.5px;color:#404040;line-height:1.25}
-.th{display:flex;gap:10px;margin-bottom:9px}
-.tbadge{flex:0 0 26px;height:26px;border-radius:50%;background:#0400FF;color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;margin-top:1px}
-.tth{font-size:14px;font-weight:700;display:flex;justify-content:space-between}
-.tpp{color:#0400FF}
-.ttx{font-size:12.3px;line-height:1.32;color:#404040;margin-top:2px}
-.legend{font-size:12.5px;color:#404040;margin-top:2px}
-.legend i{display:inline-block;width:11px;height:11px;margin:0 4px -1px 10px}
-table{width:100%;border-collapse:collapse;font-size:13.5px}
-th{text-align:right;font-size:12px;color:#404040;font-weight:700;padding:5px 6px;border-bottom:2px solid #000}
+body{width:800px;height:1000px;font-family:Arial,Helvetica,sans-serif;color:#000;background:#fff;overflow:hidden;position:relative}
+.hdr{position:relative;height:300px;padding:34px 48px 0;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0b0636 0%,#170a6e 40%,#2a12b8 72%,#4a2cf2 100%)}
+.s1{position:absolute;right:-90px;top:-60px;width:360px;height:420px;background:rgba(120,100,255,.25);transform:skewX(-22deg)}
+.s2{position:absolute;right:70px;top:38px;width:62px;height:34px;background:#4a1af5;transform:skewX(-14deg)}
+.s3{position:absolute;right:46px;top:80px;width:62px;height:34px;background:rgba(170,150,255,.75);transform:skewX(-14deg)}
+.top{display:flex;align-items:center;gap:14px;position:relative}
+.top img{height:24px}
+.kick{font-size:13px;letter-spacing:1.6px;text-transform:uppercase;opacity:.85;border-left:1px solid rgba(255,255,255,.5);padding-left:14px}
+h1{position:relative;font-size:54px;line-height:1.05;font-weight:700;margin-top:26px;letter-spacing:-.5px}
+.h1b{position:relative;font-size:31px;font-weight:700;color:#9fb0ff;margin-top:6px}
+.sub{position:relative;font-size:18px;line-height:1.38;margin-top:14px;opacity:.93;max-width:650px}
+.kpis{display:flex;gap:12px;padding:0 48px;margin-top:-30px;position:relative}
+.k{flex:1;background:#fff;border:2.5px solid #0400FF;text-align:center;padding:13px 4px 12px}
+.k.on{background:#0400FF;color:#fff}
+.kv{font-size:31px;font-weight:700;color:#0400FF;line-height:1}
+.on .kv{color:#fff}
+.kl{font-size:14px;margin-top:7px;color:#404040}
+.on .kl{color:#fff}
+.sec{padding:0 48px;margin-top:22px}
+h2{font-size:23px;color:#00A1E2;font-weight:700}
+.cap{font-size:15px;font-weight:700;margin-top:4px}
+.cols{display:flex;gap:30px;padding:0 48px;margin-top:14px}
+.c{flex:1}
+.fact{display:flex;align-items:baseline;gap:12px;border-top:1.5px solid #D8D9D8;padding:8px 0 7px}
+.fv{flex:0 0 104px;font-size:27px;font-weight:700;color:#0400FF;white-space:nowrap}
+.ft{font-size:15.5px;line-height:1.3;color:#262626}
+table{width:100%;border-collapse:collapse;margin-top:2px}
+th{font-size:14px;color:#404040;text-align:right;padding:9px 6px 7px;border-bottom:2px solid #000}
 th:first-child,td:first-child{text-align:left}
-td{text-align:right;padding:7px 6px;border-bottom:1px solid #D8D9D8}
-td.irr{color:#0400FF}
-tr.base td{background:#E6E6FF;font-weight:700}
-tr.memo td{font-style:italic;color:#404040}
-ul.r{list-style:none}
-ul.r li{font-size:12.4px;line-height:1.3;padding:5px 0 5px 12px;border-bottom:1px solid #D8D9D8;position:relative;color:#404040}
-ul.r li:before{content:"";position:absolute;left:0;top:10px;width:5px;height:5px;background:#6F2F9F}
-ul.r li b{color:#000}
-.note{font-size:12.5px;color:#404040;margin-top:7px;line-height:1.3}
-.foot{position:absolute;left:0;right:0;bottom:0;height:72px;padding:12px 48px 0;border-top:1px solid #D8D9D8;display:flex;justify-content:space-between;gap:30px}
-.foot .a{font-size:12.5px;line-height:1.45}
-.foot .b{font-size:11.5px;color:#595959;line-height:1.4;text-align:right;max-width:610px}
+td{font-size:19px;text-align:right;padding:9px 6px;border-bottom:1.5px solid #D8D9D8}
+td.i{color:#0400FF;font-weight:700}
+tr.b td{background:#E6E6FF;font-weight:700}
+.nt{font-size:13px;color:#595959;margin-top:9px;line-height:1.35}
+.foot{position:absolute;left:0;right:0;bottom:0;height:86px;background:#0b0636;color:#fff;padding:17px 48px 0;
+  display:flex;justify-content:space-between;align-items:flex-start}
+.fa{font-size:15px;line-height:1.5}
+.fa b{font-size:15.5px}
+.fb{text-align:right;font-size:14px;line-height:1.5;opacity:.9}
+.fb b{color:#9fb0ff}
 </style></head><body>
-<div class="hdr"><div class="sh1"></div><div class="sh2"></div><div class="sh3"></div>
-<img src="assets/bemobi_logo_white.png" alt="Bemobi">
-<div class="kick">Private Equity Practice 2026.2 · Investment Thesis on a Page</div>
-<div class="ttl">A Payments Platform With Capital to Unlock</div>
-<div class="sub">The fund buys Otello's 38% block at market with 100% equity and no acquisition debt, redirects capital toward growth and reinvests inside the clients Bemobi already serves.</div>
-</div>
-<div class="wrap">
-<div class="tiles"><div class="tile"><div class="tl">Fund cheque</div><div class="tv">R$789mm</div><div class="ts">100% equity, no debt</div></div><div class="tile"><div class="tl">Stake acquired</div><div class="tv">39.2%</div><div class="ts">economic (38.2% legal)</div></div><div class="tile"><div class="tl">Entry price</div><div class="tv">R$23.76</div><div class="ts">per share, at market</div></div><div class="tile"><div class="tl">Enterprise value</div><div class="tv">R$1,868mm</div><div class="ts">6.7x norm. EBITDA 2026E</div></div><div class="tile on"><div class="tl">MOIC</div><div class="tv">3.0x</div><div class="ts">3.1x before capital levers</div></div><div class="tile on"><div class="tl">IRR</div><div class="tv">24.4%</div><div class="ts">22.5% before capital levers</div></div></div>
-
-<div class="row">
- <div class="col">
-  <h3>The Opportunity: Capital Allocation</h3>
-  <div class="cs">2025 cash generated vs. returned, and adjusted net cash, R$mm</div>
-  <div class="hb"><span class="hbl">Real free cash flow 2025</span><span class="hbt" style="width:32px;background:#99CCFF"></span><span class="hbv">R$61mm</span></div><div class="hb"><span class="hbl">Returned to shareholders 2025</span><span class="hbt" style="width:149px;background:#0400FF"></span><span class="hbv">R$288mm</span></div><div style="height:6px"></div><div class="hb"><span class="hbl">Adj. net cash 2024</span><span class="hbt" style="width:300px;background:#585958"></span><span class="hbv">R$578mm</span></div><div class="hb"><span class="hbl">Adj. net cash 4Q25</span><span class="hbt" style="width:93px;background:#93959B"></span><span class="hbv">R$179mm</span></div><div class="hb"><span class="hbl">Adj. net cash 2Q26</span><span class="hbt" style="width:59px;background:#D8D9D8"></span><span class="hbv">R$114mm</span></div>
-  <div class="callout">Bemobi returned <b>4.7x</b> its real free cash flow in 2025 and adjusted net cash fell <b>80% in 18 months</b>, while the float needs capital to grow. A reference shareholder can redirect that capital to growth.</div>
- </div>
- <div class="col">
-  <h3>The Asset</h3>
-  <div class="cs">Recurring bill payments and SaaS embedded in Brazil's largest billers</div>
-  <div class="stats">
-   <div class="st"><div class="v">R$728.8mm</div><div class="l">net revenue 2025, harmonized</div></div>
-   <div class="st"><div class="v">R$213mm</div><div class="l">normalized EBITDA 2025 (29.2%), the valuation basis</div></div>
-   <div class="st"><div class="v">R$10.9bn</div><div class="l">digital TPV 2025, ≈R$15.6bn annualized in 2Q26</div></div>
-   <div class="st"><div class="v">3.8%</div><div class="l">wallet share inside the accounts it already serves</div></div>
-   <div class="st"><div class="v">12 of 15</div><div class="l">largest recurring-service companies in Brazil are clients</div></div>
-   <div class="st"><div class="v">38.2%</div><div class="l">Otello block, no shareholder agreement, no declared controller</div></div>
-  </div>
- </div>
+<div class="hdr"><div class="s1"></div><div class="s2"></div><div class="s3"></div>
+ <div class="top"><img src="assets/bemobi_logo_white.png" alt="Bemobi"><div class="kick">BMOB3 · Private Equity Practice 2026.2</div></div>
+ <h1>24.4% IRR, 3.0x MOIC</h1><div class="h1b">No debt. No multiple expansion.</div>
+ <div class="sub">We buy Otello's 38% block in Bemobi at market, all equity, and put its capital to work on growth inside the billers it already serves.</div>
 </div>
 
-<div class="row">
- <div class="col" style="flex:0 0 560px">
-  <h3>Four Theses, One Model Line Each</h3>
-  <div class="cs">Nominal IRR bridge, standalone to fund case, %</div>
-  <svg width="560" height="222" viewBox="0 0 560 222"><line x1="0" y1="164" x2="560" y2="164" stroke="#D8D9D8" stroke-width="1"/><rect x="20.5" y="70.8" width="52.3" height="93.2" fill="#585958"/><text x="46.7" y="63.8" text-anchor="middle" font-size="15" font-weight="700" fill="#000">17.3%</text><line x1="72.8" y1="70.8" x2="113.9" y2="70.8" stroke="#93959B" stroke-dasharray="3,3"/><text x="46.7" y="182" text-anchor="middle" font-size="12.5" fill="#000">Standalone</text><rect x="113.9" y="63.3" width="52.3" height="7.5" fill="#99CCFF"/><text x="140.0" y="56.3" text-anchor="middle" font-size="15" font-weight="700" fill="#000">+1.4pp</text><line x1="166.1" y1="63.3" x2="207.2" y2="63.3" stroke="#93959B" stroke-dasharray="3,3"/><text x="140.0" y="182" text-anchor="middle" font-size="12.5" fill="#000">Tier-1 Wallet</text><text x="140.0" y="197" text-anchor="middle" font-size="12.5" fill="#000">Share</text><circle cx="140.0" cy="87.8" r="10" fill="#0400FF"/><text x="140.0" y="92.3" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">4</text><rect x="207.2" y="57.4" width="52.3" height="5.9" fill="#99CCFF"/><text x="233.3" y="50.4" text-anchor="middle" font-size="15" font-weight="700" fill="#000">+1.1pp</text><line x1="259.5" y1="57.4" x2="300.5" y2="57.4" stroke="#93959B" stroke-dasharray="3,3"/><text x="233.3" y="182" text-anchor="middle" font-size="12.5" fill="#000">Recurring</text><text x="233.3" y="197" text-anchor="middle" font-size="12.5" fill="#000">Payments</text><circle cx="233.3" cy="80.3" r="10" fill="#0400FF"/><text x="233.3" y="84.8" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">2</text><rect x="300.5" y="42.8" width="52.3" height="14.5" fill="#99CCFF"/><text x="326.7" y="35.8" text-anchor="middle" font-size="15" font-weight="700" fill="#000">+2.7pp</text><line x1="352.8" y1="42.8" x2="393.9" y2="42.8" stroke="#93959B" stroke-dasharray="3,3"/><text x="326.7" y="182" text-anchor="middle" font-size="12.5" fill="#000">Cross-</text><text x="326.7" y="197" text-anchor="middle" font-size="12.5" fill="#000">Selling</text><circle cx="326.7" cy="74.4" r="10" fill="#0400FF"/><text x="326.7" y="78.9" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">3</text><rect x="393.9" y="32.6" width="52.3" height="10.2" fill="#99CCFF"/><text x="420.0" y="25.6" text-anchor="middle" font-size="15" font-weight="700" fill="#000">+1.9pp</text><line x1="446.1" y1="32.6" x2="487.2" y2="32.6" stroke="#93959B" stroke-dasharray="3,3"/><text x="420.0" y="182" text-anchor="middle" font-size="12.5" fill="#000">Consolidation</text><text x="420.0" y="197" text-anchor="middle" font-size="12.5" fill="#000">Platform</text><circle cx="420.0" cy="59.8" r="10" fill="#0400FF"/><text x="420.0" y="64.3" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">1</text><rect x="487.2" y="32.6" width="52.3" height="131.4" fill="#0400FF"/><text x="513.3" y="25.6" text-anchor="middle" font-size="15" font-weight="700" fill="#0400FF">24.4%</text><text x="513.3" y="182" text-anchor="middle" font-size="12.5" fill="#000">Fund case</text></svg>
- </div>
- <div class="col" style="padding-top:4px"><div class="th"><div class="tbadge">1</div><div class="tbody"><div class="tth">Consolidation Platform<span class="tpp">+1.9pp</span></div><div class="ttx">Release the capital only a reference shareholder controls: R$114mm of idle cash, an 80% advance on the float and the undrawn BNDES line. No bolt-ons in the base case.</div></div></div><div class="th"><div class="tbadge">2</div><div class="tbody"><div class="tth">Recurring Payments<span class="tpp">+1.1pp</span></div><div class="ttx">Bills move to Pix Automático and recurring rails: TPV grows from R$15.2bn to R$44.5bn (2026E–32E) while the take rate eases from 2.6% to 2.2%.</div></div></div><div class="th"><div class="tbadge">3</div><div class="tbody"><div class="tth">Cross-Selling on the Installed Base<span class="tpp">+2.7pp</span></div><div class="ttx">SaaS and Paytime sold to the same Tier-1 clients: each R$100 of new revenue costs R$19 of SG&A vs. R$39 today, lifting EBITDA margin from 31% to 42%.</div></div></div><div class="th"><div class="tbadge">4</div><div class="tbody"><div class="tth">Tier-1 Wallet-Share Expansion<span class="tpp">+1.4pp</span></div><div class="ttx">Serves 7 of the 10 largest telcos and 8 of the 10 largest utilities but handles only 3.8% of their R$400bn wallet; the fund case needs ~11% by 2032E.</div></div></div></div>
+<div class="kpis">
+ <div class="k"><div class="kv">R$789mm</div><div class="kl">fund cheque</div></div>
+ <div class="k"><div class="kv">6.7x</div><div class="kl">entry EV/EBITDA</div></div>
+ <div class="k on"><div class="kv">3.0x</div><div class="kl">MOIC</div></div>
+ <div class="k on"><div class="kv">24.4%</div><div class="kl">nominal IRR</div></div>
 </div>
 
-<div class="row">
- <div class="col">
-  <h3>Revenue More Than Doubles at a Higher Margin</h3>
-  <div class="cs">Fund case, R$mm · normalized EBITDA margin, %</div>
-  <svg width="530" height="204" viewBox="0 0 530 204"><line x1="0" y1="180" x2="530" y2="180" stroke="#D8D9D8"/><rect x="8.3" y="126.2" width="23.8" height="53.8" fill="#D8D9D8"/><rect x="34.1" y="164.3" width="23.8" height="15.7" fill="#99CCFF"/><text x="20.2" y="122.2" text-anchor="middle" font-size="11" fill="#404040">729</text><text x="46.0" y="160.3" text-anchor="middle" font-size="11" font-weight="700" fill="#0400FF">213</text><text x="33.1" y="196" text-anchor="middle" font-size="12" fill="#000">2025</text><text x="33.1" y="22.4" text-anchor="middle" font-size="11.5" font-weight="700" fill="#585958">29%</text><rect x="74.5" y="113.2" width="23.8" height="66.8" fill="#C8D2FF"/><rect x="100.4" y="159.3" width="23.8" height="20.7" fill="#0400FF"/><text x="86.5" y="109.2" text-anchor="middle" font-size="11" fill="#404040">904</text><text x="112.3" y="155.3" text-anchor="middle" font-size="11" font-weight="700" fill="#0400FF">280</text><text x="99.4" y="196" text-anchor="middle" font-size="12" fill="#000">26E</text><text x="99.4" y="20.8" text-anchor="middle" font-size="11.5" font-weight="700" fill="#585958">31%</text><rect x="140.8" y="103.0" width="23.8" height="77.0" fill="#C8D2FF"/><rect x="166.6" y="152.5" width="23.8" height="27.5" fill="#0400FF"/><text x="152.7" y="99.0" text-anchor="middle" font-size="11" fill="#404040">1,043</text><text x="178.6" y="148.5" text-anchor="middle" font-size="11" font-weight="700" fill="#0400FF">372</text><text x="165.6" y="196" text-anchor="middle" font-size="12" fill="#000">27E</text><text x="165.6" y="16.8" text-anchor="middle" font-size="11.5" font-weight="700" fill="#585958">36%</text><rect x="207.0" y="92.3" width="23.8" height="87.7" fill="#C8D2FF"/><rect x="232.9" y="146.8" width="23.8" height="33.2" fill="#0400FF"/><text x="218.9" y="88.3" text-anchor="middle" font-size="11" fill="#404040">1,187</text><text x="244.8" y="142.8" text-anchor="middle" font-size="11" font-weight="700" fill="#0400FF">450</text><text x="231.9" y="196" text-anchor="middle" font-size="12" fill="#000">28E</text><text x="231.9" y="15.2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#585958">38%</text><rect x="273.3" y="82.7" width="23.8" height="97.3" fill="#C8D2FF"/><rect x="299.1" y="141.4" width="23.8" height="38.6" fill="#0400FF"/><text x="285.2" y="78.7" text-anchor="middle" font-size="11" fill="#404040">1,317</text><text x="311.1" y="137.4" text-anchor="middle" font-size="11" font-weight="700" fill="#0400FF">522</text><text x="298.1" y="196" text-anchor="middle" font-size="12" fill="#000">29E</text><text x="298.1" y="13.6" text-anchor="middle" font-size="11.5" font-weight="700" fill="#585958">40%</text><rect x="339.5" y="71.9" width="23.8" height="108.1" fill="#C8D2FF"/><rect x="365.4" y="135.4" width="23.8" height="44.6" fill="#0400FF"/><text x="351.4" y="67.9" text-anchor="middle" font-size="11" fill="#404040">1,464</text><text x="377.3" y="131.4" text-anchor="middle" font-size="11" font-weight="700" fill="#0400FF">604</text><text x="364.4" y="196" text-anchor="middle" font-size="12" fill="#000">30E</text><text x="364.4" y="12.8" text-anchor="middle" font-size="11.5" font-weight="700" fill="#585958">41%</text><rect x="405.8" y="62.7" width="23.8" height="117.3" fill="#C8D2FF"/><rect x="431.6" y="130.4" width="23.8" height="49.6" fill="#0400FF"/><text x="417.7" y="58.7" text-anchor="middle" font-size="11" fill="#404040">1,588</text><text x="443.6" y="126.4" text-anchor="middle" font-size="11" font-weight="700" fill="#0400FF">672</text><text x="430.6" y="196" text-anchor="middle" font-size="12" fill="#000">31E</text><text x="430.6" y="12.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#585958">42%</text><rect x="472.0" y="53.8" width="23.8" height="126.2" fill="#C8D2FF"/><rect x="497.9" y="126.4" width="23.8" height="53.6" fill="#0400FF"/><text x="483.9" y="49.8" text-anchor="middle" font-size="11" fill="#404040">1,709</text><text x="509.8" y="122.4" text-anchor="middle" font-size="11" font-weight="700" fill="#0400FF">725</text><text x="496.9" y="196" text-anchor="middle" font-size="12" fill="#000">32E</text><text x="496.9" y="12.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#585958">42%</text><polyline fill="none" stroke="#585958" stroke-width="1.6" points="33.1,28.4 99.4,26.8 165.6,22.8 231.9,21.2 298.1,19.6 364.4,18.8 430.6,18.0 496.9,18.0"/><circle cx="33.1" cy="28.4" r="2.6" fill="#585958"/><circle cx="99.4" cy="26.8" r="2.6" fill="#585958"/><circle cx="165.6" cy="22.8" r="2.6" fill="#585958"/><circle cx="231.9" cy="21.2" r="2.6" fill="#585958"/><circle cx="298.1" cy="19.6" r="2.6" fill="#585958"/><circle cx="364.4" cy="18.8" r="2.6" fill="#585958"/><circle cx="430.6" cy="18.0" r="2.6" fill="#585958"/><circle cx="496.9" cy="18.0" r="2.6" fill="#585958"/></svg>
-  <div class="legend"><i style="background:#C8D2FF"></i>Net revenue<i style="background:#0400FF"></i>Normalized EBITDA<i style="background:#585958;height:3px;margin-bottom:3px"></i>Margin · 2025 actual, E = team estimates</div>
- </div>
- <div class="col">
-  <h3>What the Fund Receives</h3>
-  <div class="cs">Fund cash flow, R$mm · yearly dividends, exit Dec-32 at 6.67x</div>
-  <svg width="530" height="204" viewBox="0 0 530 204"><rect x="12.6" y="130.6" width="41.1" height="45.1" fill="#585958"/><text x="33.1" y="158.1" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff">(789)</text><text x="33.1" y="198" text-anchor="middle" font-size="12" fill="#000">Entry</text><rect x="78.8" y="121.3" width="41.1" height="9.3" fill="#99CCFF"/><text x="99.4" y="116.3" text-anchor="middle" font-size="12.5" font-weight="700" fill="#000">163</text><text x="99.4" y="198" text-anchor="middle" font-size="12" fill="#000">2027</text><rect x="145.1" y="126.7" width="41.1" height="3.9" fill="#99CCFF"/><text x="165.6" y="121.7" text-anchor="middle" font-size="12.5" font-weight="700" fill="#000">68</text><text x="165.6" y="198" text-anchor="middle" font-size="12" fill="#000">2028</text><rect x="211.3" y="127.5" width="41.1" height="3.0" fill="#99CCFF"/><text x="231.9" y="122.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#000">53</text><text x="231.9" y="198" text-anchor="middle" font-size="12" fill="#000">2029</text><rect x="277.6" y="124.9" width="41.1" height="5.7" fill="#99CCFF"/><text x="298.1" y="119.9" text-anchor="middle" font-size="12.5" font-weight="700" fill="#000">100</text><text x="298.1" y="198" text-anchor="middle" font-size="12" fill="#000">2030</text><rect x="343.8" y="125.0" width="41.1" height="5.6" fill="#99CCFF"/><text x="364.4" y="120.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#000">98</text><text x="364.4" y="198" text-anchor="middle" font-size="12" fill="#000">2031</text><rect x="410.1" y="123.4" width="41.1" height="7.1" fill="#99CCFF"/><text x="430.6" y="118.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#000">125</text><text x="430.6" y="198" text-anchor="middle" font-size="12" fill="#000">2032</text><rect x="476.3" y="29.4" width="41.1" height="101.1" fill="#0400FF"/><text x="496.9" y="24.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#000">1,770</text><text x="496.9" y="198" text-anchor="middle" font-size="12" fill="#000">Exit '32</text><line x1="0" y1="130.6" x2="530" y2="130.6" stroke="#93959B"/></svg>
-  <div class="legend" style="margin-left:-10px"><i style="background:#99CCFF"></i>R$607mm of dividends + R$1,770mm at exit = R$2,377mm (3.0x)</div>
- </div>
+<div class="sec">
+ <h2>Four Theses Add 7.1pp of IRR</h2>
+ <div class="cap">IRR bridge, standalone to fund case, %</div>
+ <div style="margin-top:6px"><svg width="704" height="212" viewBox="0 0 704 212"><line x1="0" y1="168" x2="704" y2="168" stroke="#D8D9D8" stroke-width="1.5"/><rect x="23.5" y="74.4" width="70.4" height="93.6" fill="#585958"/><text x="58.7" y="65.4" text-anchor="middle" font-size="21" font-weight="700" fill="#000">17.3%</text><line x1="93.9" y1="74.4" x2="140.8" y2="74.4" stroke="#93959B" stroke-width="1.5" stroke-dasharray="4,4"/><text x="58.7" y="189" text-anchor="middle" font-size="15.5" fill="#000">Standalone</text><text x="58.7" y="207" text-anchor="middle" font-size="15.5" fill="#000"></text><rect x="140.8" y="66.8" width="70.4" height="7.6" fill="#99CCFF"/><text x="176.0" y="57.8" text-anchor="middle" font-size="21" font-weight="700" fill="#000">+1.4</text><line x1="211.2" y1="66.8" x2="258.1" y2="66.8" stroke="#93959B" stroke-width="1.5" stroke-dasharray="4,4"/><text x="176.0" y="189" text-anchor="middle" font-size="15.5" fill="#000">Wallet</text><text x="176.0" y="207" text-anchor="middle" font-size="15.5" fill="#000">share</text><rect x="258.1" y="60.8" width="70.4" height="6.0" fill="#99CCFF"/><text x="293.3" y="51.8" text-anchor="middle" font-size="21" font-weight="700" fill="#000">+1.1</text><line x1="328.5" y1="60.8" x2="375.5" y2="60.8" stroke="#93959B" stroke-width="1.5" stroke-dasharray="4,4"/><text x="293.3" y="189" text-anchor="middle" font-size="15.5" fill="#000">Recurring</text><text x="293.3" y="207" text-anchor="middle" font-size="15.5" fill="#000">payments</text><rect x="375.5" y="46.2" width="70.4" height="14.6" fill="#99CCFF"/><text x="410.7" y="37.2" text-anchor="middle" font-size="21" font-weight="700" fill="#000">+2.7</text><line x1="445.9" y1="46.2" x2="492.8" y2="46.2" stroke="#93959B" stroke-width="1.5" stroke-dasharray="4,4"/><text x="410.7" y="189" text-anchor="middle" font-size="15.5" fill="#000">Cross-</text><text x="410.7" y="207" text-anchor="middle" font-size="15.5" fill="#000">selling</text><rect x="492.8" y="36.0" width="70.4" height="10.3" fill="#99CCFF"/><text x="528.0" y="27.0" text-anchor="middle" font-size="21" font-weight="700" fill="#000">+1.9</text><line x1="563.2" y1="36.0" x2="610.1" y2="36.0" stroke="#93959B" stroke-width="1.5" stroke-dasharray="4,4"/><text x="528.0" y="189" text-anchor="middle" font-size="15.5" fill="#000">Consolidation</text><text x="528.0" y="207" text-anchor="middle" font-size="15.5" fill="#000">platform</text><rect x="610.1" y="36.0" width="70.4" height="132.0" fill="#0400FF"/><text x="645.3" y="27.0" text-anchor="middle" font-size="21" font-weight="700" fill="#0400FF">24.4%</text><text x="645.3" y="189" text-anchor="middle" font-size="15.5" fill="#000">Fund</text><text x="645.3" y="207" text-anchor="middle" font-size="15.5" fill="#000">case</text></svg></div>
 </div>
 
-<div class="row">
- <div class="col">
-  <h3>Returns by Scenario</h3>
-  <div class="cs">Exit 2032E, no multiple expansion in the base case</div>
+<div class="cols">
+ <div class="c">
+  <h2>Why Bemobi</h2>
+  <div style="margin-top:6px"></div>
+  <div class="fact"><div class="fv">12 of 15</div><div class="ft">largest recurring-service companies in Brazil are clients</div></div>
+  <div class="fact"><div class="fv">3.8%</div><div class="ft">of those clients' bills run on Bemobi today</div></div>
+  <div class="fact"><div class="fv">2.3x</div><div class="ft">revenue by 2032E, margin from 29% to 42%</div></div>
+ </div>
+ <div class="c">
+  <h2>Returns by Scenario</h2>
   <table>
-   <tr><th>Case</th><th>Exit EBITDA</th><th>Exit multiple</th><th>MOIC</th><th>IRR</th></tr>
-   <tr><td>Bear + capital levers</td><td>677</td><td>6.33x</td><td>2.7x</td><td class="irr">22.0%</td></tr>
-   <tr class="base"><td>Base + capital levers</td><td>725</td><td>6.67x</td><td>3.0x</td><td class="irr">24.4%</td></tr>
-   <tr><td>Bull + capital levers</td><td>786</td><td>7.33x</td><td>4.0x</td><td class="irr">31.8%</td></tr>
-   <tr class="memo"><td>Memo: base, operations only</td><td>725</td><td>6.67x</td><td>3.1x</td><td class="irr">22.5%</td></tr>
+   <tr><th>Case</th><th>MOIC</th><th>IRR</th></tr>
+   <tr><td>Bear</td><td>2.7x</td><td class="i">22.0%</td></tr>
+   <tr class="b"><td>Base</td><td>3.0x</td><td class="i">24.4%</td></tr>
+   <tr><td>Bull</td><td>4.0x</td><td class="i">31.8%</td></tr>
   </table>
-  <div class="note">Standalone, with today's capital policy: 17.3% / 2.4x. Bear = no entry premium, bear operations, exit at 6.33x. Bull = 10% entry discount, exit at 7.33x.</div>
+  <div class="nt">Exit in 2032E. Base exits at the 6.67x entry multiple.</div>
  </div>
- <div class="col">
-  <h3>What Would Break the Thesis</h3>
-  <div class="cs">Each risk tied to a number in the model</div>
-  <ul class="r"><li><b>Mandatory tender offer:</b> Bylaws Art. 42 above 25%: IRR falls to 14.9–18.1%; a shareholder waiver is a condition precedent</li><li><b>Margin delivery:</b> bear costs alone take the standalone IRR from 17.3% to 13.1%, the largest single sensitivity</li><li><b>Take-rate compression:</b> a bear take rate alone cuts the standalone IRR to 16.2%; Pix and banks set the pace</li><li><b>Entry and exit:</b> a 20% premium to Otello gives 19.7%; an exit at 5.0x gives 19.6%</li><li><b>No governance rights:</b> the capital thesis is worth zero and the case falls back to 22.5%</li></ul>
- </div>
-</div>
 </div>
 
 <div class="foot">
- <div class="a"><b>João Mendes · Camila Pires · Lucas Cruz · Julia Soares</b><br>Mentored by Fernando Varella and Fernando Maia</div>
- <div class="b">Nominal IRR in BRL; entry 1 Jan 2027, exit Dec 2032 at the 6.67x entry multiple. Sources: Bemobi IR (2025 audited financial statements, 2Q26 filing, 2026 Reference Form, Bemobi Day 2025, bylaws); team model. Academic work, not investment advice. github.com/lucascruzfinance/Private-Equity-Practice-2026.2</div>
+ <div class="fa"><b>João Mendes · Camila Pires · Lucas Cruz · Julia Soares</b><br>Mentored by Fernando Varella and Fernando Maia</div>
+ <div class="fb">Full thesis, model and code on GitHub<br><b>github.com/lucascruzfinance</b></div>
 </div>
 </body></html>

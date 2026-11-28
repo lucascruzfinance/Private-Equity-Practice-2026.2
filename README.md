@@ -14,7 +14,7 @@
 |---|---|
 | 🏁 **Deck final** | [`Apresentacao_BEMOBI_PEP_2026_vFinal.pdf`](Apresentacao_BEMOBI_PEP_2026_vFinal.pdf): 19 páginas, em inglês, valores em R$ |
 | 🧮 **Modelo final** | [`Modelo_BMOB3.xlsx`](Modelo_BMOB3.xlsx): 16 abas, projeção por motor de receita, S&U 100% equity, escada das quatro teses, cenários, DCF e módulo de OPA |
-| 🖼️ **A tese em uma página** | [`Bemobi_BMOB3_Thesis_OnePager.png`](Bemobi_BMOB3_Thesis_OnePager.png): deal, problema, teses, plano operacional, fluxo do fundo, retornos e riscos numa imagem só (em inglês) |
+| 🖼️ **A tese em uma página** | [`Bemobi_BMOB3_Thesis_OnePager.png`](Bemobi_BMOB3_Thesis_OnePager.png): retorno, deal, escada da TIR pelas quatro teses, por que a Bemobi e cenários numa imagem só, legível no feed do LinkedIn (em inglês) |
 | 📚 **Tese aprofundada** | [`analise/TESE_APROFUNDADA_BMOB3.md`](analise/TESE_APROFUNDADA_BMOB3.md): setor, empresa, teses, deal, retornos, sensibilidades e as perguntas difíceis |
 | 📊 **Base de dados** | [`analise/DADOS_BMOB3.md`](analise/DADOS_BMOB3.md): todos os números com fonte, página e base, e uma auditoria de 224 testes |
 

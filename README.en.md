@@ -14,7 +14,7 @@
 |---|---|
 | 🏁 **Final deck** | [`Apresentacao_BEMOBI_PEP_2026_vFinal.pdf`](Apresentacao_BEMOBI_PEP_2026_vFinal.pdf): 19 pages, in English, all values in BRL |
 | 🧮 **Final model** | [`Modelo_BMOB3.xlsx`](Modelo_BMOB3.xlsx): 16 tabs, revenue built engine by engine, 100% equity sources & uses, IRR bridge across the four theses, scenarios, DCF and a tender-offer module |
-| 🖼️ **The thesis on a page** | [`Bemobi_BMOB3_Thesis_OnePager.png`](Bemobi_BMOB3_Thesis_OnePager.png): deal, problem, theses, operating plan, fund cash flow, returns and risks in a single image |
+| 🖼️ **The thesis on a page** | [`Bemobi_BMOB3_Thesis_OnePager.png`](Bemobi_BMOB3_Thesis_OnePager.png): returns, deal, the IRR bridge across the four theses, why Bemobi and scenarios in a single image, readable in the LinkedIn feed |
 | 📚 **Thesis deep dive** | [`analise/TESE_APROFUNDADA_BMOB3.md`](analise/TESE_APROFUNDADA_BMOB3.md) (PT): industry, company, theses, deal, returns, sensitivities and the hard questions |
 | 📊 **Data book** | [`analise/DADOS_BMOB3.md`](analise/DADOS_BMOB3.md) (PT): every number with source, page and accounting basis, plus a 224-test reconciliation audit |
 
