@@ -443,7 +443,7 @@ pip install -r requirements.txt
 |---|---|---|
 | [`extract_pdf.py`](tools/extract_pdf.py) | extrai o texto de PDFs de RI (releases, ITR/DFP, FRE) página a página para `.txt`, ou só os títulos de cada slide | `python tools/extract_pdf.py "fontes_bemobi/ITR_e_DFP/DFP 4T25.pdf" saida.txt` |
 | [`valida_story_excel.py`](tools/valida_story_excel.py) | confere as âncoras do storytelling (receita, EBITDA, lucro) contra as células da planilha de RI, listando todas as abas, inclusive as ocultas | `python tools/valida_story_excel.py` |
-| [`docs/onepager/gera_onepager.py`](docs/onepager/gera_onepager.py) | monta a tese em uma página em HTML/CSS com gráficos SVG e renderiza o PNG de 2400 × 3000 px | `python docs/onepager/gera_onepager.py` |
+| [`docs/onepager/gera_onepager.py`](docs/onepager/gera_onepager.py) | monta a tese em uma página em HTML/CSS com gráficos SVG e renderiza o PNG de 2160 × 2700 px (4:5, formato retrato do LinkedIn) | `python docs/onepager/gera_onepager.py` |
 | [`gera_imagens_readme.py`](tools/gera_imagens_readme.py) | gera os gráficos e prints deste README a partir do deck, do `Modelo_BMOB3.xlsx` e das páginas das fontes | `python tools/gera_imagens_readme.py` |
 
 ### Construção do modelo, versão a versão (`tools/_historico/`)

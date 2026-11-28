@@ -447,7 +447,7 @@ pip install -r requirements.txt
 |---|---|---|
 | [`extract_pdf.py`](tools/extract_pdf.py) | extracts the text of IR PDFs (releases, quarterly and annual statements, Reference Form) page by page into `.txt`, or just the title of each slide | `python tools/extract_pdf.py "fontes_bemobi/ITR_e_DFP/DFP 4T25.pdf" out.txt` |
 | [`valida_story_excel.py`](tools/valida_story_excel.py) | checks the storyline anchors (revenue, EBITDA, net income) against the IR workbook cells, listing every tab including hidden ones | `python tools/valida_story_excel.py` |
-| [`docs/onepager/gera_onepager.py`](docs/onepager/gera_onepager.py) | builds the thesis on a page in HTML/CSS with SVG charts and renders the 2400 × 3000 px PNG | `python docs/onepager/gera_onepager.py` |
+| [`docs/onepager/gera_onepager.py`](docs/onepager/gera_onepager.py) | builds the thesis on a page in HTML/CSS with SVG charts and renders the 2160 × 2700 px PNG (4:5, LinkedIn portrait) | `python docs/onepager/gera_onepager.py` |
 | [`gera_imagens_readme.py`](tools/gera_imagens_readme.py) | renders the charts and prints in this README from the deck, `Modelo_BMOB3.xlsx` and source pages | `python tools/gera_imagens_readme.py` |
 
 ### Model build, version by version (`tools/_historico/`)

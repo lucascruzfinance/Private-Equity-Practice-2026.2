@@ -1,7 +1,8 @@
 """Gera a tese em uma página (onepager.html) e o PNG para o LinkedIn.
 
 Rodar da raiz:  python docs/onepager/gera_onepager.py
-Saídas: docs/onepager/onepager.html e Bemobi_BMOB3_Thesis_OnePager.png (raiz), 2400 x 3000 px.
+Saídas: docs/onepager/onepager.html e Bemobi_BMOB3_Thesis_OnePager.png (raiz), 2160 x 2700 px (4:5, o dobro do retrato
+1080 x 1350 recomendado pelo LinkedIn).
 Todos os números vêm do deck final (Apresentacao_BEMOBI_PEP_2026_vFinal.pdf) e do Modelo_BMOB3.xlsx (v5):
 págs. 3, 4, 5, 12, 15, 17 e 18 do deck; abas Build-Up, Teses, Atribuição TIR, Returns e Deal do modelo.
 Paleta e fonte copiadas do deck (Arial; azul #0400FF, ciano #00A1E2, cinza #93959B, roxo #6F2F9F).
@@ -139,10 +140,10 @@ RISKS = [
 
 
 def build():
-    tiles = [("Fund cheque", "R$789mm", "100% equity, no acquisition debt", False),
+    tiles = [("Fund cheque", "R$789mm", "100% equity, no debt", False),
              ("Stake acquired", "39.2%", "economic (38.2% legal)", False),
              ("Entry price", "R$23.76", "per share, at market", False),
-             ("Enterprise value", "R$1,868mm", "6.7x normalized EBITDA 2026E", False),
+             ("Enterprise value", "R$1,868mm", "6.7x norm. EBITDA 2026E", False),
              ("MOIC", "3.0x", "3.1x before capital levers", True),
              ("IRR", "24.4%", "22.5% before capital levers", True)]
     tiles_html = "".join(
@@ -179,7 +180,7 @@ body{{width:1200px;height:1500px;font-family:Arial,Helvetica,sans-serif;color:#0
 .tile.on{{background:{BLUE};color:#fff}}
 .tl{{font-size:13px;color:#404040}} .on .tl,.on .ts{{color:#fff}}
 .tv{{font-size:27px;font-weight:700;color:{BLUE};margin:3px 0 2px}} .on .tv{{color:#fff}}
-.ts{{font-size:11px;color:#404040;line-height:1.2}}
+.ts{{font-size:12px;color:#404040;line-height:1.2}}
 .row{{display:flex;gap:44px;margin-top:16px}}
 .col{{flex:1;min-width:0}}
 h3{{font-size:19px;color:{CYAN};font-weight:700}}
@@ -193,13 +194,13 @@ h3{{font-size:19px;color:{CYAN};font-weight:700}}
 .stats{{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}}
 .st{{border-top:1px solid {LGRAY};padding-top:5px}}
 .st .v{{font-size:21px;font-weight:700;color:{BLUE}}}
-.st .l{{font-size:12px;color:#404040;line-height:1.25}}
+.st .l{{font-size:12.5px;color:#404040;line-height:1.25}}
 .th{{display:flex;gap:10px;margin-bottom:9px}}
 .tbadge{{flex:0 0 26px;height:26px;border-radius:50%;background:{BLUE};color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;margin-top:1px}}
 .tth{{font-size:14px;font-weight:700;display:flex;justify-content:space-between}}
 .tpp{{color:{BLUE}}}
 .ttx{{font-size:12.3px;line-height:1.32;color:#404040;margin-top:2px}}
-.legend{{font-size:11.5px;color:#404040;margin-top:2px}}
+.legend{{font-size:12.5px;color:#404040;margin-top:2px}}
 .legend i{{display:inline-block;width:11px;height:11px;margin:0 4px -1px 10px}}
 table{{width:100%;border-collapse:collapse;font-size:13.5px}}
 th{{text-align:right;font-size:12px;color:#404040;font-weight:700;padding:5px 6px;border-bottom:2px solid #000}}
@@ -212,26 +213,26 @@ ul.r{{list-style:none}}
 ul.r li{{font-size:12.4px;line-height:1.3;padding:5px 0 5px 12px;border-bottom:1px solid {LGRAY};position:relative;color:#404040}}
 ul.r li:before{{content:"";position:absolute;left:0;top:10px;width:5px;height:5px;background:{PURPLE}}}
 ul.r li b{{color:#000}}
-.note{{font-size:11.5px;color:#404040;margin-top:7px;line-height:1.3}}
+.note{{font-size:12.5px;color:#404040;margin-top:7px;line-height:1.3}}
 .foot{{position:absolute;left:0;right:0;bottom:0;height:72px;padding:12px 48px 0;border-top:1px solid {LGRAY};display:flex;justify-content:space-between;gap:30px}}
 .foot .a{{font-size:12.5px;line-height:1.45}}
-.foot .b{{font-size:10.5px;color:#595959;line-height:1.4;text-align:right;max-width:610px}}
+.foot .b{{font-size:11.5px;color:#595959;line-height:1.4;text-align:right;max-width:610px}}
 </style></head><body>
 <div class="hdr"><div class="sh1"></div><div class="sh2"></div><div class="sh3"></div>
 <img src="assets/bemobi_logo_white.png" alt="Bemobi">
 <div class="kick">Private Equity Practice 2026.2 · Investment Thesis on a Page</div>
-<div class="ttl">A Payments Engine With the Wrong Capital Policy</div>
-<div class="sub">The fund buys Otello's 38% block at market with 100% equity and no acquisition debt, changes a policy that pays out more cash than the business makes, and reinvests in growth inside clients Bemobi already serves.</div>
+<div class="ttl">A Payments Platform With Capital to Unlock</div>
+<div class="sub">The fund buys Otello's 38% block at market with 100% equity and no acquisition debt, redirects capital toward growth and reinvests inside the clients Bemobi already serves.</div>
 </div>
 <div class="wrap">
 <div class="tiles">{tiles_html}</div>
 
 <div class="row">
  <div class="col">
-  <h3>The Problem: Capital Policy</h3>
+  <h3>The Opportunity: Capital Allocation</h3>
   <div class="cs">2025 cash generated vs. returned, and adjusted net cash, R$mm</div>
   {problem}<div style="height:6px"></div>{cash}
-  <div class="callout">Bemobi paid out <b>4.7x</b> its real free cash flow and adjusted net cash fell <b>80% in 18 months</b>, while the float needs capital to grow. Only the holder of the block can change that rule.</div>
+  <div class="callout">Bemobi returned <b>4.7x</b> its real free cash flow in 2025 and adjusted net cash fell <b>80% in 18 months</b>, while the float needs capital to grow. A reference shareholder can redirect that capital to growth.</div>
  </div>
  <div class="col">
   <h3>The Asset</h3>
@@ -310,7 +311,7 @@ def render():
                 b = p.chromium.launch(channel="chrome")
             except Exception:
                 b = p.chromium.launch(channel="msedge")
-        pg = b.new_page(viewport={"width": 1200, "height": 1500}, device_scale_factor=2)
+        pg = b.new_page(viewport={"width": 1200, "height": 1500}, device_scale_factor=1.8)
         pg.goto((HERE / "onepager.html").as_uri())
         pg.wait_for_timeout(400)
         over = pg.evaluate("""() => { const f=document.querySelector('.foot').getBoundingClientRect().top;
