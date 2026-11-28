@@ -14,6 +14,7 @@
 |---|---|
 | 🏁 **Deck final** | [`Apresentacao_BEMOBI_PEP_2026_vFinal.pdf`](Apresentacao_BEMOBI_PEP_2026_vFinal.pdf): 19 páginas, em inglês, valores em R$ |
 | 🧮 **Modelo final** | [`Modelo_BMOB3.xlsx`](Modelo_BMOB3.xlsx): 16 abas, projeção por motor de receita, S&U 100% equity, escada das quatro teses, cenários, DCF e módulo de OPA |
+| 🖼️ **A tese em uma página** | [`Bemobi_BMOB3_Thesis_OnePager.png`](Bemobi_BMOB3_Thesis_OnePager.png): deal, problema, teses, plano operacional, fluxo do fundo, retornos e riscos numa imagem só (em inglês) |
 | 📚 **Tese aprofundada** | [`analise/TESE_APROFUNDADA_BMOB3.md`](analise/TESE_APROFUNDADA_BMOB3.md): setor, empresa, teses, deal, retornos, sensibilidades e as perguntas difíceis |
 | 📊 **Base de dados** | [`analise/DADOS_BMOB3.md`](analise/DADOS_BMOB3.md): todos os números com fonte, página e base, e uma auditoria de 224 testes |
 
@@ -42,6 +43,9 @@
 ---
 
 ## 1. A tese em 60 segundos
+
+<p align="center"><img src="Bemobi_BMOB3_Thesis_OnePager.png" width="80%" alt="A tese em uma página"></p>
+<p align="center"><sub>A tese inteira em uma página, no padrão visual do deck (gerada por <code>docs/onepager/gera_onepager.py</code>)</sub></p>
 
 | Item | Valor | Onde está |
 |---|---|---|
@@ -439,6 +443,7 @@ pip install -r requirements.txt
 |---|---|---|
 | [`extract_pdf.py`](tools/extract_pdf.py) | extrai o texto de PDFs de RI (releases, ITR/DFP, FRE) página a página para `.txt`, ou só os títulos de cada slide | `python tools/extract_pdf.py "fontes_bemobi/ITR_e_DFP/DFP 4T25.pdf" saida.txt` |
 | [`valida_story_excel.py`](tools/valida_story_excel.py) | confere as âncoras do storytelling (receita, EBITDA, lucro) contra as células da planilha de RI, listando todas as abas, inclusive as ocultas | `python tools/valida_story_excel.py` |
+| [`docs/onepager/gera_onepager.py`](docs/onepager/gera_onepager.py) | monta a tese em uma página em HTML/CSS com gráficos SVG e renderiza o PNG de 2400 × 3000 px | `python docs/onepager/gera_onepager.py` |
 | [`gera_imagens_readme.py`](tools/gera_imagens_readme.py) | gera os gráficos e prints deste README a partir do deck, do `Modelo_BMOB3.xlsx` e das páginas das fontes | `python tools/gera_imagens_readme.py` |
 
 ### Construção do modelo, versão a versão (`tools/_historico/`)
@@ -471,6 +476,7 @@ Private-Equity-Practice-2026.2/
 ├── README.en.md                               English version
 ├── Apresentacao_BEMOBI_PEP_2026_vFinal.pdf    🏁 o deck final (19 págs.)
 ├── Modelo_BMOB3.xlsx                          🧮 o modelo final (16 abas)
+├── Bemobi_BMOB3_Thesis_OnePager.png           🖼️ a tese em uma página
 ├── requirements.txt · LICENSE
 │
 ├── analise/                                   🔬 a pesquisa e a tese
@@ -500,7 +506,7 @@ Private-Equity-Practice-2026.2/
 │   └── QA_Stress_Test_Bemobi.pdf                  as perguntas mais prováveis da banca e como respondê-las
 │
 ├── tools/                                     🔧 código Python (ativo) · _historico/ = builds do modelo
-└── docs/img/                                  🖼️ prints dos slides, do Excel, das fontes e gráficos deste README
+└── docs/                                      🖼️ img/ = prints dos slides, do Excel, das fontes e gráficos; onepager/ = fonte da imagem única
 ```
 
 **Como ler, conforme o objetivo:**

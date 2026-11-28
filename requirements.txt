@@ -18,3 +18,5 @@ numpy>=1.26.0
 Pillow>=10.4.0
 reportlab>=4.0.0
 pycel>=1.0b30
+# playwright  renderiza a imagem única (docs/onepager/gera_onepager.py) com o Chrome ou o Edge instalados
+playwright>=1.40

@@ -14,6 +14,7 @@
 |---|---|
 | 🏁 **Final deck** | [`Apresentacao_BEMOBI_PEP_2026_vFinal.pdf`](Apresentacao_BEMOBI_PEP_2026_vFinal.pdf): 19 pages, in English, all values in BRL |
 | 🧮 **Final model** | [`Modelo_BMOB3.xlsx`](Modelo_BMOB3.xlsx): 16 tabs, revenue built engine by engine, 100% equity sources & uses, IRR bridge across the four theses, scenarios, DCF and a tender-offer module |
+| 🖼️ **The thesis on a page** | [`Bemobi_BMOB3_Thesis_OnePager.png`](Bemobi_BMOB3_Thesis_OnePager.png): deal, problem, theses, operating plan, fund cash flow, returns and risks in a single image |
 | 📚 **Thesis deep dive** | [`analise/TESE_APROFUNDADA_BMOB3.md`](analise/TESE_APROFUNDADA_BMOB3.md) (PT): industry, company, theses, deal, returns, sensitivities and the hard questions |
 | 📊 **Data book** | [`analise/DADOS_BMOB3.md`](analise/DADOS_BMOB3.md) (PT): every number with source, page and accounting basis, plus a 224-test reconciliation audit |
 
@@ -42,6 +43,9 @@
 ---
 
 ## 1. The thesis in 60 seconds
+
+<p align="center"><img src="Bemobi_BMOB3_Thesis_OnePager.png" width="80%" alt="The thesis on a page"></p>
+<p align="center"><sub>The whole thesis on one page, in the deck's visual style (built by <code>docs/onepager/gera_onepager.py</code>)</sub></p>
 
 | Item | Value | Where |
 |---|---|---|
@@ -443,6 +447,7 @@ pip install -r requirements.txt
 |---|---|---|
 | [`extract_pdf.py`](tools/extract_pdf.py) | extracts the text of IR PDFs (releases, quarterly and annual statements, Reference Form) page by page into `.txt`, or just the title of each slide | `python tools/extract_pdf.py "fontes_bemobi/ITR_e_DFP/DFP 4T25.pdf" out.txt` |
 | [`valida_story_excel.py`](tools/valida_story_excel.py) | checks the storyline anchors (revenue, EBITDA, net income) against the IR workbook cells, listing every tab including hidden ones | `python tools/valida_story_excel.py` |
+| [`docs/onepager/gera_onepager.py`](docs/onepager/gera_onepager.py) | builds the thesis on a page in HTML/CSS with SVG charts and renders the 2400 × 3000 px PNG | `python docs/onepager/gera_onepager.py` |
 | [`gera_imagens_readme.py`](tools/gera_imagens_readme.py) | renders the charts and prints in this README from the deck, `Modelo_BMOB3.xlsx` and source pages | `python tools/gera_imagens_readme.py` |
 
 ### Model build, version by version (`tools/_historico/`)
@@ -475,6 +480,7 @@ Private-Equity-Practice-2026.2/
 ├── README.en.md                               this file
 ├── Apresentacao_BEMOBI_PEP_2026_vFinal.pdf    🏁 final deck (19 pages)
 ├── Modelo_BMOB3.xlsx                          🧮 final model (16 tabs)
+├── Bemobi_BMOB3_Thesis_OnePager.png           🖼️ the thesis on a page
 ├── requirements.txt · LICENSE
 │
 ├── analise/                                   🔬 research and thesis (Portuguese)
@@ -504,7 +510,7 @@ Private-Equity-Practice-2026.2/
 │   └── QA_Stress_Test_Bemobi.pdf                  likely panel questions and how to answer them
 │
 ├── tools/                                     🔧 Python code (active) · _historico/ = model builds
-└── docs/img/                                  🖼️ slide, Excel and source prints and charts used in the READMEs
+└── docs/                                      🖼️ img/ = slide, Excel and source prints and charts; onepager/ = source of the one-page image
 ```
 
 ---
