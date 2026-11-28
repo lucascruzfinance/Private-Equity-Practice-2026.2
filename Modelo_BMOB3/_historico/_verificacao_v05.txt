@@ -1,0 +1,35 @@
+VERIFICAÇÃO MODELO BMOB3 v0.5
+Arquivo: C:\Users\Lucas\Desktop\Private_Equity_Program_BMOB3\Modelo_BMOB3\Modelo_BMOB3_v0.5.xlsx
+SHA-256: A4A81BCB8C74629D9923342E155E724DB7DF9C5E68D504D414AC9CA95D80F141
+Fórmulas: 2122
+Placar: 29/29
+
+OK | abas obrigatórias | []
+OK | fórmulas sem referência quebrada | 2122 fórmulas
+OK | cache sem erros Excel | 0 erros
+OK | abas ocultas | []
+OK | ocultações documentadas | rows={'Sensibilidade': [82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148]}; cols={}
+OK | links externos | 0 links
+OK | named ranges válidos | 0 nomes; quebrados=[]
+OK | 13 checks terminais | ['OK', 'OK', 'OK', 'OK', 'OK', 'OK', 'OK', 'OK', 'OK', 'OK', 'OK', 'OK', 'OK']
+OK | Gate G2 | APROVADO COM LIMITAÇÕES
+OK | Sources = Uses | uses=789.078672
+OK | sem dívida de aquisição | 0
+OK | participação legal | 38.22007076%
+OK | participação econômica | 39.21911411%
+OK | capital legal fecha | 0
+OK | capital econômico fecha | 0
+OK | MOIC Bear | calc=1.395526; xlsx=1.395526
+OK | XIRR Bear | calc=7.455226%; xlsx=7.455226%
+OK | MOIC Base | calc=2.339531; xlsx=2.339531
+OK | XIRR Base | calc=19.686898%; xlsx=19.686897%
+OK | MOIC Bull | calc=3.362045; xlsx=3.362045
+OK | XIRR Bull | calc=28.809288%; xlsx=28.809288%
+OK | fees no t0 Base | t0=-789.078672; uses=789.078672
+OK | cash roll-forward | [0, 0, 0, 0, 0, 0]
+OK | balanço econômico | [0, 0, 0, 0, 0, 0]
+OK | DCF por ação | R$14.2988
+OK | Ke > g | Ke=18.0%; g=4.0%
+OK | sensibilidades conectadas | todos os outputs são fórmulas
+OK | premissas centralizadas | linhas=61
+OK | blocos GRAF | 14 blocos

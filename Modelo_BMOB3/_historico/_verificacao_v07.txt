@@ -1,0 +1,21 @@
+VERIFICAÇÃO MODELO BMOB3 v0.7
+Arquivo: C:\Users\Lucas\Desktop\Private_Equity_Program_BMOB3\Modelo_BMOB3\Modelo_BMOB3_v0.7.xlsx
+Abas: 19
+Células preenchidas: 10442
+Fórmulas: 5085
+Erros de fórmula: 0
+Manifesto atual: 37 slides; 2 apêndices; 72 especificações; 11 gráficos QA nativos
+Gate G4: APROVADO COM LIMITAÇÕES; checks: OK, OK, OK, OK, OK, OK, OK, OK, OK, OK
+
+ÂNCORAS v0.6 → v0.7
+OK | Reference price | Aporte!B5 | 23.76 -> 23.76 | delta 0
+OK | Uses | Aporte!B34 | 789.0786720432001 -> 789.0786720432001 | delta 0
+OK | Base MOIC | Returns!B32 | 2.3395313727860056 -> 2.3395313727860056 | delta 0
+OK | Base XIRR | Returns!B33 | 0.19686897887840343 -> 0.19686897397041325 | delta -4.907990180935684e-9
+OK | Bear MOIC | Returns!B52 | 1.3955258232669683 -> 1.3955258232669683 | delta 0
+OK | Bear XIRR | Returns!B53 | 0.07455225988835965 -> 0.07455225884914399 | delta -1.039215657971937e-9
+OK | Bull MOIC | Returns!B72 | 3.3620446749888666 -> 3.3620446749888666 | delta 0
+OK | Bull XIRR | Returns!B73 | 0.2880928827748612 -> 0.28809288144111633 | delta -1.333744892306754e-9
+OK | DCF per share | DCF_FCFE!B17 | 14.298804958164657 -> 14.298804958164661 | delta 3.552713678800501e-15
+
+RESULTADO: APROVADO COM LIMITAÇÕES DOCUMENTADAS

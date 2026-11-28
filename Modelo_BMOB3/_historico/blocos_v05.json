@@ -1,0 +1,90 @@
+{
+  "version": "v0.5",
+  "generated_at": "2026-10-03T13:45:39.783977",
+  "blocks": {
+    "G_PROJ_BASE": {
+      "range": "Projecao!A15:G51",
+      "source": "Premissas + DADOS",
+      "check": "Checks C06",
+      "status": "LIMITADO"
+    },
+    "G_PROJ_BEAR": {
+      "range": "Projecao!A54:G90",
+      "source": "Premissas + DADOS",
+      "check": "Returns Bear",
+      "status": "LIMITADO"
+    },
+    "G_PROJ_BULL": {
+      "range": "Projecao!A93:G129",
+      "source": "Premissas + DADOS",
+      "check": "Returns Bull",
+      "status": "LIMITADO"
+    },
+    "G_3STMT": {
+      "range": "Model_3Stmt!A5:G44",
+      "source": "DADOS + premissas",
+      "check": "Checks C06–C07",
+      "status": "LIMITADO"
+    },
+    "G_SU": {
+      "range": "Aporte!A27:B38",
+      "source": "DADOS + fees [est]",
+      "check": "Checks C01–C02",
+      "status": "READY"
+    },
+    "G_BUILDUP_GAP": {
+      "range": "Premissas!A38:M44",
+      "source": "DADOS §6/§23",
+      "check": "Checks L03",
+      "status": "BLOCKED"
+    },
+    "G_RET_BASE": {
+      "range": "Returns!A17:G35",
+      "source": "Modelo",
+      "check": "Checks C09–C11",
+      "status": "READY"
+    },
+    "G_RET_SCEN": {
+      "range": "Returns!A19:G75",
+      "source": "Modelo",
+      "check": "MOIC/XIRR",
+      "status": "READY"
+    },
+    "G_DCF": {
+      "range": "DCF_FCFE!A5:F27",
+      "source": "Modelo + Ke/g [est]",
+      "check": "Ke > g",
+      "status": "LIMITADO"
+    },
+    "G_SENS_ENTRY": {
+      "range": "Sensibilidade!A4:G19",
+      "source": "Modelo",
+      "check": "Mesmo ledger",
+      "status": "READY"
+    },
+    "G_SENS_OPS": {
+      "range": "Sensibilidade!A22:G33",
+      "source": "Modelo",
+      "check": "Mesmo ledger",
+      "status": "READY"
+    },
+    "G_EXTREMO": {
+      "range": "Sensibilidade!A70:F74",
+      "source": "Modelo",
+      "check": "Testes de sanidade",
+      "status": "READY"
+    },
+    "G_BRIDGE": {
+      "range": "Aporte!A102:C112",
+      "source": "DADOS §24.1",
+      "check": "Checks C08",
+      "status": "READY"
+    },
+    "G_CHECKS": {
+      "range": "Checks!A4:F22",
+      "source": "Modelo",
+      "check": "13 checks",
+      "status": "READY"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "workbook": "C:\\Users\\Lucas\\Desktop\\Private_Equity_Program_BMOB3\\Modelo_BMOB3\\Modelo_BMOB3_v0.7.xlsx",
+  "sheets": 19,
+  "populatedCells": 10442,
+  "formulas": 5085,
+  "formulaErrors": [],
+  "anchors": [
+    {
+      "label": "Reference price",
+      "cell": "Aporte!B5",
+      "before": 23.76,
+      "after": 23.76,
+      "delta": 0,
+      "ok": true
+    },
+    {
+      "label": "Uses",
+      "cell": "Aporte!B34",
+      "before": 789.0786720432001,
+      "after": 789.0786720432001,
+      "delta": 0,
+      "ok": true
+    },
+    {
+      "label": "Base MOIC",
+      "cell": "Returns!B32",
+      "before": 2.3395313727860056,
+      "after": 2.3395313727860056,
+      "delta": 0,
+      "ok": true
+    },
+    {
+      "label": "Base XIRR",
+      "cell": "Returns!B33",
+      "before": 0.19686897887840343,
+      "after": 0.19686897397041325,
+      "delta": -4.907990180935684e-9,
+      "ok": true
+    },
+    {
+      "label": "Bear MOIC",
+      "cell": "Returns!B52",
+      "before": 1.3955258232669683,
+      "after": 1.3955258232669683,
+      "delta": 0,
+      "ok": true
+    },
+    {
+      "label": "Bear XIRR",
+      "cell": "Returns!B53",
+      "before": 0.07455225988835965,
+      "after": 0.07455225884914399,
+      "delta": -1.039215657971937e-9,
+      "ok": true
+    },
+    {
+      "label": "Bull MOIC",
+      "cell": "Returns!B72",
+      "before": 3.3620446749888666,
+      "after": 3.3620446749888666,
+      "delta": 0,
+      "ok": true
+    },
+    {
+      "label": "Bull XIRR",
+      "cell": "Returns!B73",
+      "before": 0.2880928827748612,
+      "after": 0.28809288144111633,
+      "delta": -1.333744892306754e-9,
+      "ok": true
+    },
+    {
+      "label": "DCF per share",
+      "cell": "DCF_FCFE!B17",
+      "before": 14.298804958164657,
+      "after": 14.298804958164661,
+      "delta": 3.552713678800501e-15,
+      "ok": true
+    }
+  ],
+  "manifest": {
+    "slides": 37,
+    "appendices": 2,
+    "charts": 72,
+    "nativeQaCharts": 11
+  },
+  "g4Status": "APROVADO COM LIMITAÇÕES",
+  "checkStatuses": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+  ],
+  "passed": true
+}

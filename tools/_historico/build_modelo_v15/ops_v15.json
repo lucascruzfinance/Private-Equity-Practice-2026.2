@@ -1,0 +1,976 @@
+[
+ {
+  "op": "copy",
+  "sheet": "Scenarios",
+  "src": "C43:I43",
+  "dst": "C100:I100"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "C100",
+  "v": "Scenario Output Table | Full Model Run per Case"
+ },
+ {
+  "op": "copy",
+  "sheet": "Scenarios",
+  "src": "C9:I9",
+  "dst": "C102:I102"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "C102",
+  "v": "Output"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "D102",
+  "v": "[Units]"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "E102",
+  "v": "Selected"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "F102",
+  "v": "Bear"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "G102",
+  "v": "Base"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "H102",
+  "v": "Bull"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "I102",
+  "v": "Source / rationale"
+ },
+ {
+  "op": "copy",
+  "sheet": "Scenarios",
+  "src": "C10:I10",
+  "dst": "C103:I103"
+ },
+ {
+  "op": "copy",
+  "sheet": "Scenarios",
+  "src": "C10:I10",
+  "dst": "C104:I104"
+ },
+ {
+  "op": "copy",
+  "sheet": "Scenarios",
+  "src": "C10:I10",
+  "dst": "C105:I105"
+ },
+ {
+  "op": "copy",
+  "sheet": "Scenarios",
+  "src": "C10:I10",
+  "dst": "C106:I106"
+ },
+ {
+  "op": "copy",
+  "sheet": "Scenarios",
+  "src": "C10:I10",
+  "dst": "C107:I107"
+ },
+ {
+  "op": "copy",
+  "sheet": "Scenarios",
+  "src": "C10:I10",
+  "dst": "C108:I108"
+ },
+ {
+  "op": "copy",
+  "sheet": "Scenarios",
+  "src": "C10:I10",
+  "dst": "C109:I109"
+ },
+ {
+  "op": "copy",
+  "sheet": "Scenarios",
+  "src": "C10:I10",
+  "dst": "C110:I110"
+ },
+ {
+  "op": "copy",
+  "sheet": "Scenarios",
+  "src": "C10:I10",
+  "dst": "C111:I111"
+ },
+ {
+  "op": "copy",
+  "sheet": "Scenarios",
+  "src": "C10:I10",
+  "dst": "C112:I112"
+ },
+ {
+  "op": "copy",
+  "sheet": "Scenarios",
+  "src": "C10:I10",
+  "dst": "C113:I113"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "C103",
+  "v": "Case index (data table input)"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "D103",
+  "v": "[#]"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "E103",
+  "v": ""
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "F103",
+  "v": 1
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "G103",
+  "v": 2
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "H103",
+  "v": 3
+ },
+ {
+  "op": "nf",
+  "sheet": "Scenarios",
+  "rng": "F103:H103",
+  "nf": "0"
+ },
+ {
+  "op": "plain",
+  "sheet": "Scenarios",
+  "rng": "E103:H103",
+  "color": 8289660
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "I103",
+  "v": "What-If data table, row input = F7 (selector)"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "C104",
+  "v": "Net revenue 2031E"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "D104",
+  "v": "[R$ mm]"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "E104",
+  "v": "='Build-Up'!L24"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "I104",
+  "v": "Build-Up row 24"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Scenarios!E104:H104"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "C105",
+  "v": "Normalized EBITDA 2031E"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "D105",
+  "v": "[R$ mm]"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "E105",
+  "v": "='Build-Up'!L42"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "I105",
+  "v": "Build-Up row 42"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Scenarios!E105:H105"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "C106",
+  "v": "Normalized EBITDA margin 2031E"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "D106",
+  "v": "[%]"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "E106",
+  "v": "='Build-Up'!L43"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "I106",
+  "v": "Build-Up row 43"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Scenarios!F10",
+  "dst": "Scenarios!E106:H106"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "C107",
+  "v": "Entry EV / normalized EBITDA 2026E"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "D107",
+  "v": "[x]"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "E107",
+  "v": "=Deal!F19"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "I107",
+  "v": "Deal F19, includes entry premium"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!E26",
+  "dst": "Scenarios!E107:H107"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "C108",
+  "v": "Exit EV / normalized EBITDA"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "D108",
+  "v": "[x]"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "E108",
+  "v": "=H18"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "I108",
+  "v": "Scenarios row 18"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!E26",
+  "dst": "Scenarios!E108:H108"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "C109",
+  "v": "Fund equity"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "D109",
+  "v": "[R$ mm]"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "E109",
+  "v": "=Deal!F43"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "I109",
+  "v": "Deal F43, block plus fees"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Scenarios!E109:H109"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "C110",
+  "v": "Exit net cash, 100% of company"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "D110",
+  "v": "[R$ mm]"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "E110",
+  "v": "=Returns!J13"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "I110",
+  "v": "Returns J13"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Scenarios!E110:H110"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "C111",
+  "v": "Exit equity proceeds to fund"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "D111",
+  "v": "[R$ mm]"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "E111",
+  "v": "=Returns!J14"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "I111",
+  "v": "Returns J14"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Scenarios!E111:H111"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "C112",
+  "v": "MOIC"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "D112",
+  "v": "[x]"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "E112",
+  "v": "=Returns!F15"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "I112",
+  "v": "Returns F15, sponsor ledger"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F26",
+  "dst": "Scenarios!E112:H112"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "C113",
+  "v": "XIRR"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "D113",
+  "v": "[%]"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "E113",
+  "v": "=Returns!F16"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "I113",
+  "v": "Returns F16, sponsor ledger"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Scenarios!F10",
+  "dst": "Scenarios!E113:H113"
+ },
+ {
+  "op": "plain",
+  "sheet": "Scenarios",
+  "rng": "E104:H113",
+  "color": 0
+ },
+ {
+  "op": "table",
+  "sheet": "Scenarios",
+  "rng": "E103:H113",
+  "rowinput": "F7"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "D25",
+  "v": "=Scenarios!F105"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E25",
+  "v": "=Scenarios!F108"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "F25",
+  "v": "=Scenarios!F112"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "G25",
+  "v": "=Scenarios!F113"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "D26",
+  "v": "=Scenarios!G105"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E26",
+  "v": "=Scenarios!G108"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "F26",
+  "v": "=Scenarios!G112"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "G26",
+  "v": "=Scenarios!G113"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "D27",
+  "v": "=Scenarios!H105"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E27",
+  "v": "=Scenarios!H108"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "F27",
+  "v": "=Scenarios!H112"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "G27",
+  "v": "=Scenarios!H113"
+ },
+ {
+  "op": "plain",
+  "sheet": "Returns",
+  "rng": "E25:E27",
+  "color": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "D68",
+  "v": "=((Scenarios!$F$105*D$67+Scenarios!$F$110)*Deal!$F$21/Scenarios!$F$109)^(365/(DATE(2031,12,31)-Deal!$F$7))-1"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E68",
+  "v": "=((Scenarios!$F$105*E$67+Scenarios!$F$110)*Deal!$F$21/Scenarios!$F$109)^(365/(DATE(2031,12,31)-Deal!$F$7))-1"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "F68",
+  "v": "=((Scenarios!$F$105*F$67+Scenarios!$F$110)*Deal!$F$21/Scenarios!$F$109)^(365/(DATE(2031,12,31)-Deal!$F$7))-1"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "G68",
+  "v": "=((Scenarios!$F$105*G$67+Scenarios!$F$110)*Deal!$F$21/Scenarios!$F$109)^(365/(DATE(2031,12,31)-Deal!$F$7))-1"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "H68",
+  "v": "=((Scenarios!$F$105*H$67+Scenarios!$F$110)*Deal!$F$21/Scenarios!$F$109)^(365/(DATE(2031,12,31)-Deal!$F$7))-1"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "D69",
+  "v": "=((Scenarios!$G$105*D$67+Scenarios!$G$110)*Deal!$F$21/Scenarios!$G$109)^(365/(DATE(2031,12,31)-Deal!$F$7))-1"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E69",
+  "v": "=((Scenarios!$G$105*E$67+Scenarios!$G$110)*Deal!$F$21/Scenarios!$G$109)^(365/(DATE(2031,12,31)-Deal!$F$7))-1"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "F69",
+  "v": "=((Scenarios!$G$105*F$67+Scenarios!$G$110)*Deal!$F$21/Scenarios!$G$109)^(365/(DATE(2031,12,31)-Deal!$F$7))-1"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "G69",
+  "v": "=((Scenarios!$G$105*G$67+Scenarios!$G$110)*Deal!$F$21/Scenarios!$G$109)^(365/(DATE(2031,12,31)-Deal!$F$7))-1"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "H69",
+  "v": "=((Scenarios!$G$105*H$67+Scenarios!$G$110)*Deal!$F$21/Scenarios!$G$109)^(365/(DATE(2031,12,31)-Deal!$F$7))-1"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "D70",
+  "v": "=((Scenarios!$H$105*D$67+Scenarios!$H$110)*Deal!$F$21/Scenarios!$H$109)^(365/(DATE(2031,12,31)-Deal!$F$7))-1"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E70",
+  "v": "=((Scenarios!$H$105*E$67+Scenarios!$H$110)*Deal!$F$21/Scenarios!$H$109)^(365/(DATE(2031,12,31)-Deal!$F$7))-1"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "F70",
+  "v": "=((Scenarios!$H$105*F$67+Scenarios!$H$110)*Deal!$F$21/Scenarios!$H$109)^(365/(DATE(2031,12,31)-Deal!$F$7))-1"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "G70",
+  "v": "=((Scenarios!$H$105*G$67+Scenarios!$H$110)*Deal!$F$21/Scenarios!$H$109)^(365/(DATE(2031,12,31)-Deal!$F$7))-1"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "H70",
+  "v": "=((Scenarios!$H$105*H$67+Scenarios!$H$110)*Deal!$F$21/Scenarios!$H$109)^(365/(DATE(2031,12,31)-Deal!$F$7))-1"
+ },
+ {
+  "op": "copy",
+  "sheet": "Returns",
+  "src": "C38:F38",
+  "dst": "C39:F39"
+ },
+ {
+  "op": "copy",
+  "sheet": "Returns",
+  "src": "C37:F37",
+  "dst": "C38:F38"
+ },
+ {
+  "op": "copy",
+  "sheet": "Returns",
+  "src": "C37:F37",
+  "dst": "C40:F40"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "C34",
+  "v": "Revenue growth"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "D34",
+  "v": "=('Build-Up'!L24-'Build-Up'!G24)*'Build-Up'!G43*Deal!F19*Deal!F21"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E34",
+  "v": "=D34/$D$39"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "F34",
+  "v": "Revenue added, at entry margin and entry multiple"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "C35",
+  "v": "Margin expansion"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "D35",
+  "v": "=('Build-Up'!L43-'Build-Up'!G43)*'Build-Up'!L24*Deal!F19*Deal!F21"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E35",
+  "v": "=D35/$D$39"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "F35",
+  "v": "Normalized margin gain on exit revenue, entry multiple"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "C36",
+  "v": "Net cash accumulation"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E36",
+  "v": "=D36/$D$39"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "F36",
+  "v": "Retained FCFE less debt-like runoff, payout at zero"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "C37",
+  "v": "Multiple expansion"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E37",
+  "v": "=D37/$D$39"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "F37",
+  "v": "Zero in base case"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "C38",
+  "v": "Transaction fees"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "D38",
+  "v": "=-Deal!F42"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E38",
+  "v": "=D38/$D$39"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "F38",
+  "v": "Paid at entry, never recovered"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "C39",
+  "v": "Total value creation"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "D39",
+  "v": "=SUM(D34:D38)"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E39",
+  "v": "=SUM(E34:E38)"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!E34",
+  "dst": "Returns!E39"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "F39",
+  "v": "Fund proceeds less fund equity"
+ },
+ {
+  "op": "plain",
+  "sheet": "Returns",
+  "rng": "D34:D35",
+  "color": 32768
+ },
+ {
+  "op": "plain",
+  "sheet": "Returns",
+  "rng": "D38",
+  "color": 32768
+ },
+ {
+  "op": "align",
+  "sheet": "Returns",
+  "rng": "F34:F40",
+  "h": -4131
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "C40",
+  "v": "Check: bridge less sponsor gain"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "D40",
+  "v": "=D39-(SUM(F11:J11)+J14+E10)"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E40",
+  "v": "=IF(ABS(D40)<0.001,\"OK\",\"FAIL\")"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "F40",
+  "v": "Must be zero"
+ },
+ {
+  "op": "plain",
+  "sheet": "Returns",
+  "rng": "C40:F40",
+  "color": 8289660,
+  "italic": true
+ },
+ {
+  "op": "copy",
+  "sheet": "Checks",
+  "src": "C14:F17",
+  "dst": "C17:F20"
+ },
+ {
+  "op": "copy",
+  "sheet": "Checks",
+  "src": "C13:F13",
+  "dst": "C14:F14"
+ },
+ {
+  "op": "copy",
+  "sheet": "Checks",
+  "src": "C13:F13",
+  "dst": "C15:F15"
+ },
+ {
+  "op": "copy",
+  "sheet": "Checks",
+  "src": "C13:F13",
+  "dst": "C16:F16"
+ },
+ {
+  "op": "set",
+  "sheet": "Checks",
+  "cell": "C14",
+  "v": "Value bridge ties to sponsor gain"
+ },
+ {
+  "op": "set",
+  "sheet": "Checks",
+  "cell": "D14",
+  "v": "=Returns!D40"
+ },
+ {
+  "op": "set",
+  "sheet": "Checks",
+  "cell": "E14",
+  "v": "=IF(ABS(D14)<0.001,\"OK\",\"FAIL\")"
+ },
+ {
+  "op": "set",
+  "sheet": "Checks",
+  "cell": "F14",
+  "v": "Growth, margin, cash, multiple and fees sum to the gain"
+ },
+ {
+  "op": "set",
+  "sheet": "Checks",
+  "cell": "C15",
+  "v": "Bear below Base below Bull"
+ },
+ {
+  "op": "set",
+  "sheet": "Checks",
+  "cell": "D15",
+  "v": "=Scenarios!H112-Scenarios!F112"
+ },
+ {
+  "op": "set",
+  "sheet": "Checks",
+  "cell": "E15",
+  "v": "=IF(AND(Scenarios!F112<Scenarios!G112,Scenarios!G112<Scenarios!H112),\"OK\",\"FAIL\")"
+ },
+ {
+  "op": "set",
+  "sheet": "Checks",
+  "cell": "F15",
+  "v": "MOIC ordering from the full model run per case"
+ },
+ {
+  "op": "set",
+  "sheet": "Checks",
+  "cell": "C16",
+  "v": "Selected case equals output table"
+ },
+ {
+  "op": "set",
+  "sheet": "Checks",
+  "cell": "D16",
+  "v": "=INDEX(Scenarios!F112:H112,Scenarios!F7)-Returns!F15"
+ },
+ {
+  "op": "set",
+  "sheet": "Checks",
+  "cell": "E16",
+  "v": "=IF(ABS(D16)<0.000001,\"OK\",\"FAIL\")"
+ },
+ {
+  "op": "set",
+  "sheet": "Checks",
+  "cell": "F16",
+  "v": "Data table recalculated with the live selector"
+ },
+ {
+  "op": "set",
+  "sheet": "Checks",
+  "cell": "F19",
+  "v": "Open diligence gate, outside the model"
+ },
+ {
+  "op": "set",
+  "sheet": "Checks",
+  "cell": "F20",
+  "v": "Open diligence gate, outside the model"
+ },
+ {
+  "op": "align",
+  "sheet": "Checks",
+  "rng": "F17:F20",
+  "h": -4131
+ },
+ {
+  "op": "nf",
+  "sheet": "Checks",
+  "rng": "D17:D20",
+  "nf": "0"
+ }
+]

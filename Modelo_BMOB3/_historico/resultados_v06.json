@@ -1,0 +1,220 @@
+{
+  "workbook": "C:\\Users\\Lucas\\Desktop\\Private_Equity_Program_BMOB3\\Modelo_BMOB3\\Modelo_BMOB3_v0.6.xlsx",
+  "sheets": 19,
+  "populatedCells": 10122,
+  "formulas": 5084,
+  "formulaErrors": [],
+  "anchors": [
+    {
+      "label": "Preço de referência",
+      "cell": "Aporte!B5",
+      "before": 23.76,
+      "after": 23.76,
+      "delta": 0,
+      "ok": true
+    },
+    {
+      "label": "Uses",
+      "cell": "Aporte!B34",
+      "before": 789.0786720432001,
+      "after": 789.0786720432001,
+      "delta": 0,
+      "ok": true
+    },
+    {
+      "label": "Base MOIC",
+      "cell": "Returns!B32",
+      "before": 2.3395313727860056,
+      "after": 2.3395313727860056,
+      "delta": 0,
+      "ok": true
+    },
+    {
+      "label": "Base XIRR",
+      "cell": "Returns!B33",
+      "before": 0.19686897397041325,
+      "after": 0.19686897887840343,
+      "delta": 4.907990180935684e-9,
+      "ok": true
+    },
+    {
+      "label": "Bear MOIC",
+      "cell": "Returns!B52",
+      "before": 1.3955258232669683,
+      "after": 1.3955258232669683,
+      "delta": 0,
+      "ok": true
+    },
+    {
+      "label": "Bear XIRR",
+      "cell": "Returns!B53",
+      "before": 0.07455225884914399,
+      "after": 0.07455225988835965,
+      "delta": 1.039215657971937e-9,
+      "ok": true
+    },
+    {
+      "label": "Bull MOIC",
+      "cell": "Returns!B72",
+      "before": 3.3620446749888666,
+      "after": 3.3620446749888666,
+      "delta": 0,
+      "ok": true
+    },
+    {
+      "label": "Bull XIRR",
+      "cell": "Returns!B73",
+      "before": 0.28809288144111633,
+      "after": 0.2880928827748612,
+      "delta": 1.333744892306754e-9,
+      "ok": true
+    },
+    {
+      "label": "DCF por ação",
+      "cell": "DCF_FCFE!B17",
+      "before": 14.298804958164661,
+      "after": 14.298804958164657,
+      "delta": -3.552713678800501e-15,
+      "ok": true
+    }
+  ],
+  "manifest": {
+    "body": 46,
+    "appendices": 24,
+    "registry": 42,
+    "legacy": 28
+  },
+  "chartCount": 11,
+  "chartBindings": [
+    {
+      "type": "bar",
+      "title": "TAM por vertical [R$ bi | gestão]",
+      "series": [
+        {
+          "formula": "'GRAF'!$B$761:$B$763",
+          "categoryFormula": "'GRAF'!$A$761:$A$763"
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "title": "Take rate trimestral [%]",
+      "series": [
+        {
+          "formula": "'GRAF'!$B$768:$B$785",
+          "categoryFormula": "'GRAF'!$A$768:$A$785"
+        }
+      ]
+    },
+    {
+      "type": "doughnut",
+      "title": "Estrutura acionária [% das ações]",
+      "series": [
+        {
+          "formula": "'GRAF'!$B$790:$B$794",
+          "categoryFormula": "'GRAF'!$A$790:$A$794"
+        }
+      ]
+    },
+    {
+      "type": "bar",
+      "title": "EBITDA normalizado e ajustado [R$ mm]",
+      "series": [
+        {
+          "formula": "'GRAF'!$B$799:$B$800",
+          "categoryFormula": "'GRAF'!$A$799:$A$800"
+        }
+      ]
+    },
+    {
+      "type": "bar",
+      "title": "FCF real e capital devolvido [R$ mm]",
+      "series": [
+        {
+          "formula": "'GRAF'!$B$805:$B$806",
+          "categoryFormula": "'GRAF'!$A$805:$A$806"
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "title": "Caixa, float e earn-outs [R$ mm]",
+      "series": [
+        {
+          "formula": "'GRAF'!$B$811:$B$813",
+          "categoryFormula": "'GRAF'!$A$811:$A$813"
+        },
+        {
+          "formula": "'GRAF'!$C$811:$C$813",
+          "categoryFormula": "'GRAF'!$A$811:$A$813"
+        },
+        {
+          "formula": "'GRAF'!$D$811:$D$813",
+          "categoryFormula": "'GRAF'!$A$811:$A$813"
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "title": "SG&A e CPV sobre receita [%]",
+      "series": [
+        {
+          "formula": "'GRAF'!$B$818:$B$822",
+          "categoryFormula": "'GRAF'!$A$818:$A$822"
+        },
+        {
+          "formula": "'GRAF'!$C$818:$C$822",
+          "categoryFormula": "'GRAF'!$A$818:$A$822"
+        }
+      ]
+    },
+    {
+      "type": "bar",
+      "title": "MOIC por cenário [x | MODELO]",
+      "series": [
+        {
+          "formula": "'GRAF'!$B$827:$B$829",
+          "categoryFormula": "'GRAF'!$A$827:$A$829"
+        }
+      ]
+    },
+    {
+      "type": "bar",
+      "title": "XIRR por cenário [% | MODELO]",
+      "series": [
+        {
+          "formula": "'GRAF'!$B$834:$B$836",
+          "categoryFormula": "'GRAF'!$A$834:$A$836"
+        }
+      ]
+    },
+    {
+      "type": "bar",
+      "title": "DCF/FCFE e preço de referência [R$/ação | MODELO]",
+      "series": [
+        {
+          "formula": "'GRAF'!$B$841:$B$842",
+          "categoryFormula": "'GRAF'!$A$841:$A$842"
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "title": "Receita e EBITDA normalizado [R$ mm | MODELO]",
+      "series": [
+        {
+          "formula": "'GRAF'!$B$847:$B$852",
+          "categoryFormula": "'GRAF'!$A$847:$A$852"
+        },
+        {
+          "formula": "'GRAF'!$C$847:$C$852",
+          "categoryFormula": "'GRAF'!$A$847:$A$852"
+        }
+      ]
+    }
+  ],
+  "orphanSeries": [],
+  "g4Errors": [],
+  "g4Status": "APROVADO COM LIMITAÇÕES",
+  "passed": true
+}

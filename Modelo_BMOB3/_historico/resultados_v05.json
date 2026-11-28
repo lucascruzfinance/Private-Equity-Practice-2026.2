@@ -1,0 +1,55 @@
+{
+  "file": "C:\\Users\\Lucas\\Desktop\\Private_Equity_Program_BMOB3\\Modelo_BMOB3\\Modelo_BMOB3_v0.5.xlsx",
+  "sha256": "A4A81BCB8C74629D9923342E155E724DB7DF9C5E68D504D414AC9CA95D80F141",
+  "tests_passed": 29,
+  "tests_total": 29,
+  "gate_g2": "APROVADO COM LIMITAÇÕES",
+  "fund_uses_mm": 789.0786720432001,
+  "legal_stake": 0.38220070761287045,
+  "economic_stake": 0.3921911411224218,
+  "returns": {
+    "Bear": {
+      "flows": [
+        -789.0786720432001,
+        29.034838023094558,
+        48.60545016318654,
+        23.771681846104936,
+        59.674960095549096,
+        940.0927332975576
+      ],
+      "moic": 1.3955258232669683,
+      "xirr": 0.07455225884914399
+    },
+    "Base": {
+      "flows": [
+        -789.0786720432001,
+        24.115660428981812,
+        51.2095677825793,
+        34.805643120496654,
+        80.46057362997524,
+        1655.482863879353
+      ],
+      "moic": 2.3395313727860056,
+      "xirr": 0.19686897397041325
+    },
+    "Bull": {
+      "flows": [
+        -789.0786720432001,
+        20.90185389593293,
+        51.546079720980316,
+        39.62816355208793,
+        89.06965581912897,
+        2451.771994501997
+      ],
+      "moic": 3.3620446749888666,
+      "xirr": 0.28809288144111633
+    }
+  },
+  "dcf_equity_mm": 1192.9157955596606,
+  "dcf_per_share": 14.298804958164661,
+  "limitations": [
+    "Modelo integrado normalizado de valuation, não DFP estatutária projetada.",
+    "Ke e g são premissas do analista; DCF é triangulação.",
+    "Earn-outs projetados de R$209 mm excedem o passivo reconhecido de R$172,785 mm e incorporam reavaliação/futuros pagamentos."
+  ]
+}

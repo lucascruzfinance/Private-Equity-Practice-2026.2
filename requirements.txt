@@ -1,0 +1,20 @@
+# Bemobi (BMOB3) — Private Equity Practice 2026.2
+# Python 3.11+  ·  pip install -r requirements.txt
+#
+# pdfplumber  extração de texto e render de páginas dos PDFs de RI (tools/extract_pdf.py, tools/gera_imagens_readme.py)
+# pypdf       utilidades de PDF (páginas, metadados)
+# openpyxl    leitura e construção do modelo em Excel (tools/valida_story_excel.py e os builds em tools/_historico/)
+# matplotlib  gráficos dos READMEs (tools/gera_imagens_readme.py)
+# numpy       apoio numérico dos gráficos
+# Pillow      tratamento de imagens
+# reportlab   geração dos PDFs de storytelling da fase de construção (tools/_historico/)
+# pycel       recálculo independente das fórmulas do Excel (tools/_historico/verifica_v04.py)
+
+pdfplumber>=0.11.0
+pypdf>=5.0.0
+openpyxl>=3.1.5
+matplotlib>=3.8.0
+numpy>=1.26.0
+Pillow>=10.4.0
+reportlab>=4.0.0
+pycel>=1.0b30

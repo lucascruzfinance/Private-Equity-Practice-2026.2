@@ -1,0 +1,3275 @@
+[
+ {
+  "op": "addsheet",
+  "name": "Atribuicao_TIR",
+  "after": "Returns"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "E20",
+  "v": 1
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "F20",
+  "v": 1
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "G20",
+  "v": 1
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "F18",
+  "v": "=Deal!F19"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "C116",
+  "v": "Decomposição de TIR (v1.6): ajustes do motor"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "C118",
+  "v": "Razão float líquido / TPV anual (2026E)"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "D118",
+  "v": "[%]"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "F118",
+  "v": "='BMOB Standalone Model'!G65/('Build-Up'!G10*1000)"
+ },
+ {
+  "op": "set",
+  "sheet": "Scenarios",
+  "cell": "J118",
+  "v": "DADOS §11.1: 5,1% é sobre TPV trimestral; sobre o anual vira ~1,3%"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Scenarios!F10",
+  "dst": "Scenarios!F118"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "H11",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=1,CHOOSE(Scenarios!$F$7,Scenarios!E45,Scenarios!E66,Scenarios!E87),Scenarios!E45)"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "I11",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=1,CHOOSE(Scenarios!$F$7,Scenarios!F45,Scenarios!F66,Scenarios!F87),Scenarios!F45)"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "J11",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=1,CHOOSE(Scenarios!$F$7,Scenarios!G45,Scenarios!G66,Scenarios!G87),Scenarios!G45)"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "K11",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=1,CHOOSE(Scenarios!$F$7,Scenarios!H45,Scenarios!H66,Scenarios!H87),Scenarios!H45)"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "L11",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=1,CHOOSE(Scenarios!$F$7,Scenarios!I45,Scenarios!I66,Scenarios!I87),Scenarios!I45)"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "H12",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=1,CHOOSE(Scenarios!$F$7,Scenarios!E46,Scenarios!E67,Scenarios!E88),Scenarios!E46)"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "I12",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=1,CHOOSE(Scenarios!$F$7,Scenarios!F46,Scenarios!F67,Scenarios!F88),Scenarios!F46)"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "J12",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=1,CHOOSE(Scenarios!$F$7,Scenarios!G46,Scenarios!G67,Scenarios!G88),Scenarios!G46)"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "K12",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=1,CHOOSE(Scenarios!$F$7,Scenarios!H46,Scenarios!H67,Scenarios!H88),Scenarios!H46)"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "L12",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=1,CHOOSE(Scenarios!$F$7,Scenarios!I46,Scenarios!I67,Scenarios!I88),Scenarios!I46)"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "H30",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=2,CHOOSE(Scenarios!$F$7,Scenarios!E51,Scenarios!E72,Scenarios!E93),Scenarios!E51)"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "I30",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=2,CHOOSE(Scenarios!$F$7,Scenarios!F51,Scenarios!F72,Scenarios!F93),Scenarios!F51)"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "J30",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=2,CHOOSE(Scenarios!$F$7,Scenarios!G51,Scenarios!G72,Scenarios!G93),Scenarios!G51)"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "K30",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=2,CHOOSE(Scenarios!$F$7,Scenarios!H51,Scenarios!H72,Scenarios!H93),Scenarios!H51)"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "L30",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=2,CHOOSE(Scenarios!$F$7,Scenarios!I51,Scenarios!I72,Scenarios!I93),Scenarios!I51)"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "H35",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=2,CHOOSE(Scenarios!$F$7,Scenarios!E52,Scenarios!E73,Scenarios!E94),Scenarios!E52)"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "I35",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=2,CHOOSE(Scenarios!$F$7,Scenarios!F52,Scenarios!F73,Scenarios!F94),Scenarios!F52)"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "J35",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=2,CHOOSE(Scenarios!$F$7,Scenarios!G52,Scenarios!G73,Scenarios!G94),Scenarios!G52)"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "K35",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=2,CHOOSE(Scenarios!$F$7,Scenarios!H52,Scenarios!H73,Scenarios!H94),Scenarios!H52)"
+ },
+ {
+  "op": "set",
+  "sheet": "Build-Up",
+  "cell": "L35",
+  "v": "=IF('Atribuicao_TIR'!$D$4>=2,CHOOSE(Scenarios!$F$7,Scenarios!I52,Scenarios!I73,Scenarios!I94),Scenarios!I52)"
+ },
+ {
+  "op": "set",
+  "sheet": "BMOB Standalone Model",
+  "cell": "G92",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "BMOB Standalone Model",
+  "cell": "H65",
+  "v": "='Build-Up'!H10*1000*Scenarios!$F$118"
+ },
+ {
+  "op": "set",
+  "sheet": "BMOB Standalone Model",
+  "cell": "H91",
+  "v": "=H33+H56-H50-H63+H73-H75-H89-(H65-G65)*'Atribuicao_TIR'!$D$5"
+ },
+ {
+  "op": "set",
+  "sheet": "BMOB Standalone Model",
+  "cell": "H92",
+  "v": "=MAX(0,H91)*IF('Atribuicao_TIR'!$D$4=4,0,Scenarios!$H$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "BMOB Standalone Model",
+  "cell": "I65",
+  "v": "='Build-Up'!I10*1000*Scenarios!$F$118"
+ },
+ {
+  "op": "set",
+  "sheet": "BMOB Standalone Model",
+  "cell": "I91",
+  "v": "=I33+I56-I50-I63+I73-I75-I89-(I65-H65)*'Atribuicao_TIR'!$D$5"
+ },
+ {
+  "op": "set",
+  "sheet": "BMOB Standalone Model",
+  "cell": "I92",
+  "v": "=MAX(0,I91)*IF('Atribuicao_TIR'!$D$4=4,0,Scenarios!$H$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "BMOB Standalone Model",
+  "cell": "J65",
+  "v": "='Build-Up'!J10*1000*Scenarios!$F$118"
+ },
+ {
+  "op": "set",
+  "sheet": "BMOB Standalone Model",
+  "cell": "J91",
+  "v": "=J33+J56-J50-J63+J73-J75-J89-(J65-I65)*'Atribuicao_TIR'!$D$5"
+ },
+ {
+  "op": "set",
+  "sheet": "BMOB Standalone Model",
+  "cell": "J92",
+  "v": "=MAX(0,J91)*IF('Atribuicao_TIR'!$D$4=4,0,Scenarios!$H$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "BMOB Standalone Model",
+  "cell": "K65",
+  "v": "='Build-Up'!K10*1000*Scenarios!$F$118"
+ },
+ {
+  "op": "set",
+  "sheet": "BMOB Standalone Model",
+  "cell": "K91",
+  "v": "=K33+K56-K50-K63+K73-K75-K89-(K65-J65)*'Atribuicao_TIR'!$D$5"
+ },
+ {
+  "op": "set",
+  "sheet": "BMOB Standalone Model",
+  "cell": "K92",
+  "v": "=MAX(0,K91)*IF('Atribuicao_TIR'!$D$4=4,0,Scenarios!$H$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "BMOB Standalone Model",
+  "cell": "L65",
+  "v": "='Build-Up'!L10*1000*Scenarios!$F$118"
+ },
+ {
+  "op": "set",
+  "sheet": "BMOB Standalone Model",
+  "cell": "L91",
+  "v": "=L33+L56-L50-L63+L73-L75-L89-(L65-K65)*'Atribuicao_TIR'!$D$5"
+ },
+ {
+  "op": "set",
+  "sheet": "BMOB Standalone Model",
+  "cell": "L92",
+  "v": "=MAX(0,L91)*IF('Atribuicao_TIR'!$D$4=4,0,Scenarios!$H$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B1",
+  "v": "Atribuição de TIR: standalone, teses e fontes de retorno (v1.6)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B2",
+  "v": "Motor: BMOB Standalone Model + Returns. D4 (passo K) e D5 (float) são as entradas das tabelas de dados desta aba."
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B4",
+  "v": "Passo K (seletor; 3 = fundo, caso de referência)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D4",
+  "v": 3
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B5",
+  "v": "Float consome caixa no FCFE (1 = sim; 0 = memo da tese II)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D5",
+  "v": 1
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B6",
+  "v": "K=0 standalone · K=1 +tese IV (TPV, take rate) · K=2 +tese III (custos) · K=3 fundo (payout 100%) · K=4 memo tese I (retém caixa)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "J3",
+  "v": "Constantes (ligadas a Deal, Scenarios e Returns)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "J4",
+  "v": "F: investimento do fundo (R$ mm)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "K4",
+  "v": "=Deal!F43"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "J5",
+  "v": "s: participação econômica do fundo"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "K5",
+  "v": "=Deal!F21"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "J6",
+  "v": "Eq: equity 100% a preço de mercado (R$ mm)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "K6",
+  "v": "=Deal!F12"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "J7",
+  "v": "E_in: EBITDA normalizado 2026E (R$ mm)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "K7",
+  "v": "=Deal!F18"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "J8",
+  "v": "m_in: múltiplo de entrada (EV / EBITDA 2026E)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "K8",
+  "v": "=Deal!F19"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "J9",
+  "v": "m_out: múltiplo de saída (caso selecionado)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "K9",
+  "v": "=Scenarios!H18"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "J10",
+  "v": "ND_in: dívida líquida ampliada na entrada (− = caixa líquido)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "K10",
+  "v": "=-Deal!F16"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B7",
+  "v": "A. Motor do fundo por passo K (tabela de dados; entrada de linha = D4)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C8",
+  "v": "K →"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D8",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E8",
+  "v": 1
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F8",
+  "v": 2
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G8",
+  "v": 3
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "H8",
+  "v": 4
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B9",
+  "v": "TIR do fundo"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C9",
+  "v": "=Returns!F16"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B10",
+  "v": "MOIC"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C10",
+  "v": "=Returns!F15"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B11",
+  "v": "EBITDA normalizado 2031E (R$ mm)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C11",
+  "v": "='Build-Up'!L42"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B12",
+  "v": "Dívida líquida ampliada 2031E (R$ mm; − = caixa líquido)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C12",
+  "v": "=-Returns!J13"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B13",
+  "v": "Distribuição ao fundo 2027 (R$ mm)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C13",
+  "v": "=Returns!F11"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B14",
+  "v": "Distribuição ao fundo 2028 (R$ mm)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C14",
+  "v": "=Returns!G11"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B15",
+  "v": "Distribuição ao fundo 2029 (R$ mm)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C15",
+  "v": "=Returns!H11"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B16",
+  "v": "Distribuição ao fundo 2030 (R$ mm)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C16",
+  "v": "=Returns!I11"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B17",
+  "v": "Distribuição ao fundo 2031 (R$ mm)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C17",
+  "v": "=Returns!J11"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B18",
+  "v": "Valor de saída ao fundo (R$ mm)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C18",
+  "v": "=Returns!J14"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B19",
+  "v": "EV de saída, 100% (R$ mm)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C19",
+  "v": "=Returns!J12"
+ },
+ {
+  "op": "table",
+  "sheet": "Atribuicao_TIR",
+  "rng": "C8:H19",
+  "rowinput": "D4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B21",
+  "v": "B. Ganho do fundo por fonte (R$ mm, fração do fundo, sem desconto)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D21",
+  "v": "K=0"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D22",
+  "v": "=$K$5*$K$8*(D11-$K$7)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D23",
+  "v": "=$K$5*($K$9-$K$8)*D11"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D24",
+  "v": "=$K$5*($K$10-D12)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D25",
+  "v": "=SUM(D13:D17)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D26",
+  "v": "=-($K$4-$K$5*$K$6)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D27",
+  "v": "=SUM(D22:D26)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D28",
+  "v": "=ROUND(D27-(D18+D25-$K$4),6)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E21",
+  "v": "K=1"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E22",
+  "v": "=$K$5*$K$8*(E11-$K$7)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E23",
+  "v": "=$K$5*($K$9-$K$8)*E11"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E24",
+  "v": "=$K$5*($K$10-E12)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E25",
+  "v": "=SUM(E13:E17)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E26",
+  "v": "=-($K$4-$K$5*$K$6)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E27",
+  "v": "=SUM(E22:E26)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E28",
+  "v": "=ROUND(E27-(E18+E25-$K$4),6)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F21",
+  "v": "K=2"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F22",
+  "v": "=$K$5*$K$8*(F11-$K$7)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F23",
+  "v": "=$K$5*($K$9-$K$8)*F11"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F24",
+  "v": "=$K$5*($K$10-F12)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F25",
+  "v": "=SUM(F13:F17)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F26",
+  "v": "=-($K$4-$K$5*$K$6)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F27",
+  "v": "=SUM(F22:F26)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F28",
+  "v": "=ROUND(F27-(F18+F25-$K$4),6)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G21",
+  "v": "K=3"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G22",
+  "v": "=$K$5*$K$8*(G11-$K$7)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G23",
+  "v": "=$K$5*($K$9-$K$8)*G11"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G24",
+  "v": "=$K$5*($K$10-G12)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G25",
+  "v": "=SUM(G13:G17)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G26",
+  "v": "=-($K$4-$K$5*$K$6)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G27",
+  "v": "=SUM(G22:G26)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G28",
+  "v": "=ROUND(G27-(G18+G25-$K$4),6)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "H21",
+  "v": "K=4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "H22",
+  "v": "=$K$5*$K$8*(H11-$K$7)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "H23",
+  "v": "=$K$5*($K$9-$K$8)*H11"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "H24",
+  "v": "=$K$5*($K$10-H12)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "H25",
+  "v": "=SUM(H13:H17)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "H26",
+  "v": "=-($K$4-$K$5*$K$6)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "H27",
+  "v": "=SUM(H22:H26)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "H28",
+  "v": "=ROUND(H27-(H18+H25-$K$4),6)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B22",
+  "v": "Geração de EBITDA (a m_in)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B23",
+  "v": "Expansão / (contração) de múltiplo"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B24",
+  "v": "Desalavancagem (caixa retido)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B25",
+  "v": "Dividendos recebidos"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B26",
+  "v": "Taxas de entrada"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B27",
+  "v": "Ganho total"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B28",
+  "v": "Check: ganho − (saída + dividendos − F) = 0"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B30",
+  "v": "C. TIR do fundo por passo K e por float (tabela de dados de 2 entradas)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C31",
+  "v": "=Returns!F16"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D31",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E31",
+  "v": 1
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F31",
+  "v": 2
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G31",
+  "v": 3
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "H31",
+  "v": 4
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C32",
+  "v": 1
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C33",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B31",
+  "v": "K → (topo) · float ↓ (esquerda)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B32",
+  "v": "Float consome caixa (tese II como custo; caso correto)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B33",
+  "v": "Float fora do FCFE (memo: float tratado como fonte)"
+ },
+ {
+  "op": "table2",
+  "sheet": "Atribuicao_TIR",
+  "rng": "C31:H33",
+  "rowinput": "D4",
+  "colinput": "D5"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B35",
+  "v": "D. Escada de TIR por fonte: fluxos datados por passo K (R$ mm)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B36",
+  "v": "Data"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C36",
+  "v": "A: entrada e taxas"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D36",
+  "v": "B: + EBITDA"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E36",
+  "v": "C: + múltiplo"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F36",
+  "v": "D: + desalavancagem"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G36",
+  "v": "E: + dividendos"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B37",
+  "v": "Passo K = 0"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B38",
+  "v": "=Returns!E17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B39",
+  "v": "=Returns!F17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B40",
+  "v": "=Returns!G17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B41",
+  "v": "=Returns!H17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B42",
+  "v": "=Returns!I17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B43",
+  "v": "=Returns!J17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C38",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D38",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E38",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F38",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G38",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C39",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D39",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E39",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F39",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G39",
+  "v": "=D13"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C40",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D40",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E40",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F40",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G40",
+  "v": "=D14"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C41",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D41",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E41",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F41",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G41",
+  "v": "=D15"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C42",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D42",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E42",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F42",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G42",
+  "v": "=D16"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C43",
+  "v": "=$K$5*$K$6"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D43",
+  "v": "=$K$5*$K$6+$K$5*$K$8*(D$11-$K$7)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E43",
+  "v": "=D43+$K$5*($K$9-$K$8)*D$11"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F43",
+  "v": "=E43+$K$5*($K$10-D$12)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G43",
+  "v": "=D$18+D$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C44",
+  "v": "=XIRR(C38:C43,$B$38:$B$43)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D44",
+  "v": "=XIRR(D38:D43,$B$38:$B$43)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E44",
+  "v": "=XIRR(E38:E43,$B$38:$B$43)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F44",
+  "v": "=XIRR(F38:F43,$B$38:$B$43)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G44",
+  "v": "=XIRR(G38:G43,$B$38:$B$43)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B44",
+  "v": "TIR do passo"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B46",
+  "v": "Passo K = 1"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B47",
+  "v": "=Returns!E17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B48",
+  "v": "=Returns!F17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B49",
+  "v": "=Returns!G17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B50",
+  "v": "=Returns!H17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B51",
+  "v": "=Returns!I17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B52",
+  "v": "=Returns!J17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C47",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D47",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E47",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F47",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G47",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C48",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D48",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E48",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F48",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G48",
+  "v": "=E13"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C49",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D49",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E49",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F49",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G49",
+  "v": "=E14"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C50",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D50",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E50",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F50",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G50",
+  "v": "=E15"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C51",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D51",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E51",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F51",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G51",
+  "v": "=E16"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C52",
+  "v": "=$K$5*$K$6"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D52",
+  "v": "=$K$5*$K$6+$K$5*$K$8*(E$11-$K$7)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E52",
+  "v": "=D52+$K$5*($K$9-$K$8)*E$11"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F52",
+  "v": "=E52+$K$5*($K$10-E$12)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G52",
+  "v": "=E$18+E$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C53",
+  "v": "=XIRR(C47:C52,$B$47:$B$52)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D53",
+  "v": "=XIRR(D47:D52,$B$47:$B$52)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E53",
+  "v": "=XIRR(E47:E52,$B$47:$B$52)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F53",
+  "v": "=XIRR(F47:F52,$B$47:$B$52)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G53",
+  "v": "=XIRR(G47:G52,$B$47:$B$52)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B53",
+  "v": "TIR do passo"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B55",
+  "v": "Passo K = 2"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B56",
+  "v": "=Returns!E17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B57",
+  "v": "=Returns!F17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B58",
+  "v": "=Returns!G17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B59",
+  "v": "=Returns!H17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B60",
+  "v": "=Returns!I17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B61",
+  "v": "=Returns!J17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C56",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D56",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E56",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F56",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G56",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C57",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D57",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E57",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F57",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G57",
+  "v": "=F13"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C58",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D58",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E58",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F58",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G58",
+  "v": "=F14"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C59",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D59",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E59",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F59",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G59",
+  "v": "=F15"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C60",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D60",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E60",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F60",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G60",
+  "v": "=F16"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C61",
+  "v": "=$K$5*$K$6"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D61",
+  "v": "=$K$5*$K$6+$K$5*$K$8*(F$11-$K$7)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E61",
+  "v": "=D61+$K$5*($K$9-$K$8)*F$11"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F61",
+  "v": "=E61+$K$5*($K$10-F$12)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G61",
+  "v": "=F$18+F$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C62",
+  "v": "=XIRR(C56:C61,$B$56:$B$61)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D62",
+  "v": "=XIRR(D56:D61,$B$56:$B$61)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E62",
+  "v": "=XIRR(E56:E61,$B$56:$B$61)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F62",
+  "v": "=XIRR(F56:F61,$B$56:$B$61)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G62",
+  "v": "=XIRR(G56:G61,$B$56:$B$61)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B62",
+  "v": "TIR do passo"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B64",
+  "v": "Passo K = 3"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B65",
+  "v": "=Returns!E17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B66",
+  "v": "=Returns!F17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B67",
+  "v": "=Returns!G17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B68",
+  "v": "=Returns!H17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B69",
+  "v": "=Returns!I17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B70",
+  "v": "=Returns!J17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C65",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D65",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E65",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F65",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G65",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C66",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D66",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E66",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F66",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G66",
+  "v": "=G13"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C67",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D67",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E67",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F67",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G67",
+  "v": "=G14"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C68",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D68",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E68",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F68",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G68",
+  "v": "=G15"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C69",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D69",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E69",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F69",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G69",
+  "v": "=G16"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C70",
+  "v": "=$K$5*$K$6"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D70",
+  "v": "=$K$5*$K$6+$K$5*$K$8*(G$11-$K$7)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E70",
+  "v": "=D70+$K$5*($K$9-$K$8)*G$11"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F70",
+  "v": "=E70+$K$5*($K$10-G$12)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G70",
+  "v": "=G$18+G$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C71",
+  "v": "=XIRR(C65:C70,$B$65:$B$70)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D71",
+  "v": "=XIRR(D65:D70,$B$65:$B$70)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E71",
+  "v": "=XIRR(E65:E70,$B$65:$B$70)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F71",
+  "v": "=XIRR(F65:F70,$B$65:$B$70)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G71",
+  "v": "=XIRR(G65:G70,$B$65:$B$70)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B71",
+  "v": "TIR do passo"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B73",
+  "v": "Passo K = 4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B74",
+  "v": "=Returns!E17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B75",
+  "v": "=Returns!F17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B76",
+  "v": "=Returns!G17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B77",
+  "v": "=Returns!H17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B78",
+  "v": "=Returns!I17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B79",
+  "v": "=Returns!J17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C74",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D74",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E74",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F74",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G74",
+  "v": "=-$K$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C75",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D75",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E75",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F75",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G75",
+  "v": "=H13"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C76",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D76",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E76",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F76",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G76",
+  "v": "=H14"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C77",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D77",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E77",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F77",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G77",
+  "v": "=H15"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C78",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D78",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E78",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F78",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G78",
+  "v": "=H16"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C79",
+  "v": "=$K$5*$K$6"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D79",
+  "v": "=$K$5*$K$6+$K$5*$K$8*(H$11-$K$7)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E79",
+  "v": "=D79+$K$5*($K$9-$K$8)*H$11"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F79",
+  "v": "=E79+$K$5*($K$10-H$12)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G79",
+  "v": "=H$18+H$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C80",
+  "v": "=XIRR(C74:C79,$B$74:$B$79)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D80",
+  "v": "=XIRR(D74:D79,$B$74:$B$79)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E80",
+  "v": "=XIRR(E74:E79,$B$74:$B$79)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F80",
+  "v": "=XIRR(F74:F79,$B$74:$B$79)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G80",
+  "v": "=XIRR(G74:G79,$B$74:$B$79)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B80",
+  "v": "TIR do passo"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B83",
+  "v": "E. Matriz de TIR por tese e fonte (pp; as colunas somam à TIR do fundo)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B84",
+  "v": "Fonte"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C84",
+  "v": "Standalone (K=0)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D84",
+  "v": "+ Tese IV (TPV, take rate)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E84",
+  "v": "+ Tese III (custos)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F84",
+  "v": "Fundo (K=3)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G84",
+  "v": "Memo: tese I (reter caixa, K=4 − K=3)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "H84",
+  "v": "Memo: tese II (float: consome − fora)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B85",
+  "v": "Taxas e custo de entrada"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C85",
+  "v": "=C44"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D85",
+  "v": "=(C53)-(C44)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E85",
+  "v": "=(C62)-(C53)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F85",
+  "v": "=C71"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B86",
+  "v": "Geração de EBITDA"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C86",
+  "v": "=D44-C44"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D86",
+  "v": "=(D53-C53)-(D44-C44)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E86",
+  "v": "=(D62-C62)-(D53-C53)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F86",
+  "v": "=D71-C71"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B87",
+  "v": "Expansão de múltiplo"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C87",
+  "v": "=E44-D44"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D87",
+  "v": "=(E53-D53)-(E44-D44)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E87",
+  "v": "=(E62-D62)-(E53-D53)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F87",
+  "v": "=E71-D71"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B88",
+  "v": "Desalavancagem (caixa retido)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C88",
+  "v": "=F44-E44"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D88",
+  "v": "=(F53-E53)-(F44-E44)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E88",
+  "v": "=(F62-E62)-(F53-E53)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F88",
+  "v": "=F71-E71"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B89",
+  "v": "Dividendo incremental"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C89",
+  "v": "=G44-F44"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D89",
+  "v": "=(G53-F53)-(G44-F44)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E89",
+  "v": "=(G62-F62)-(G53-F53)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F89",
+  "v": "=G71-F71"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B90",
+  "v": "TIR total"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C90",
+  "v": "=SUM(C85:C89)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D90",
+  "v": "=SUM(D85:D89)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E90",
+  "v": "=SUM(E85:E89)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F90",
+  "v": "=SUM(F85:F89)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G90",
+  "v": "=H9-G9"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "H90",
+  "v": "=G32-G33"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B91",
+  "v": "MOIC"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C91",
+  "v": "=D10"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D91",
+  "v": "=E10-D10"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E91",
+  "v": "=F10-E10"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F91",
+  "v": "=G10"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G91",
+  "v": "=H10-G10"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B92",
+  "v": "Check: SA + IV + III − fundo (deve ser 0)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C92",
+  "v": "=ROUND(C90+D90+E90-F90,6)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B94",
+  "v": "F. Matriz de valor (R$ mm, fração do fundo, sem desconto)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B95",
+  "v": "Fonte"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C95",
+  "v": "Standalone (K=0)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D95",
+  "v": "+ Tese IV"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E95",
+  "v": "+ Tese III"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F95",
+  "v": "Fundo (K=3)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G95",
+  "v": "Memo: tese I (K=4 − K=3)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B96",
+  "v": "Geração de EBITDA"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C96",
+  "v": "=D22"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D96",
+  "v": "=E22-D22"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E96",
+  "v": "=F22-E22"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F96",
+  "v": "=G22"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G96",
+  "v": "=H22-G22"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B97",
+  "v": "Expansão de múltiplo"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C97",
+  "v": "=D23"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D97",
+  "v": "=E23-D23"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E97",
+  "v": "=F23-E23"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F97",
+  "v": "=G23"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G97",
+  "v": "=H23-G23"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B98",
+  "v": "Desalavancagem (caixa retido)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C98",
+  "v": "=D24"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D98",
+  "v": "=E24-D24"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E98",
+  "v": "=F24-E24"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F98",
+  "v": "=G24"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G98",
+  "v": "=H24-G24"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B99",
+  "v": "Dividendos recebidos"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C99",
+  "v": "=D25"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D99",
+  "v": "=E25-D25"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E99",
+  "v": "=F25-E25"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F99",
+  "v": "=G25"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G99",
+  "v": "=H25-G25"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B100",
+  "v": "Taxas de entrada"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C100",
+  "v": "=D26"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D100",
+  "v": "=E26-D26"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E100",
+  "v": "=F26-E26"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F100",
+  "v": "=G26"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G100",
+  "v": "=H26-G26"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B101",
+  "v": "Ganho total"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C101",
+  "v": "=SUM(C96:C100)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D101",
+  "v": "=SUM(D96:D100)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E101",
+  "v": "=SUM(E96:E100)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F101",
+  "v": "=SUM(F96:F100)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G101",
+  "v": "=SUM(G96:G100)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B102",
+  "v": "Check: fundo − (SA + IV + III) (deve ser 0)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C102",
+  "v": "=ROUND(F101-(C101+D101+E101),6)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B104",
+  "v": "G. Checagens"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B105",
+  "v": "Escada de TIR fecha com o motor, todos os passos (diferença máx.)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C105",
+  "v": "=ROUND(MAX(ABS(G44-D9),ABS(G53-E9),ABS(G62-F9),ABS(G71-G9),ABS(G80-H9)),6)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B106",
+  "v": "A+B+C+D = valor de saída, todos os passos (diferença máx., R$ mm)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C106",
+  "v": "=ROUND(MAX(ABS(F43-D18),ABS(F52-E18),ABS(F61-F18),ABS(F70-G18),ABS(F79-H18)),6)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B107",
+  "v": "Ganho = saída + dividendos − F, todos os passos (diferença máx., R$ mm)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C107",
+  "v": "=ROUND(MAX(ABS(D28),ABS(E28),ABS(F28),ABS(G28),ABS(H28)),6)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B108",
+  "v": "Matriz de TIR fecha (SA + IV + III = fundo)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C108",
+  "v": "=IF(ABS(C92)<0.000001,\"OK\",\"ERRO\")"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B109",
+  "v": "Seletor D4 = 3 (fundo como caso de referência)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C109",
+  "v": "=IF(D4=3,\"OK\",\"ATENÇÃO: seletor diferente de 3\")"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Atribuicao_TIR!C9:H9"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Atribuicao_TIR!C31:H33"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Atribuicao_TIR!C44:G44"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Atribuicao_TIR!C53:G53"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Atribuicao_TIR!C62:G62"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Atribuicao_TIR!C71:G71"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Atribuicao_TIR!C80:G80"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Atribuicao_TIR!C85:H90"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Atribuicao_TIR!K5"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F15",
+  "dst": "Atribuicao_TIR!C10:H10"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F15",
+  "dst": "Atribuicao_TIR!C91:G91"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F15",
+  "dst": "Atribuicao_TIR!K8:K9"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Atribuicao_TIR!C11:H19"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Atribuicao_TIR!D22:H28"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Atribuicao_TIR!K4"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Atribuicao_TIR!K6:K7"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Atribuicao_TIR!K10"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Atribuicao_TIR!C96:G102"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!E17",
+  "dst": "Atribuicao_TIR!B38:B43"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!E17",
+  "dst": "Atribuicao_TIR!B46:B51"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!E17",
+  "dst": "Atribuicao_TIR!B55:B60"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!E17",
+  "dst": "Atribuicao_TIR!B64:B69"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!E17",
+  "dst": "Atribuicao_TIR!B73:B78"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Atribuicao_TIR!C38:G43"
+ },
+ {
+  "op": "bold",
+  "sheet": "Atribuicao_TIR",
+  "rng": "B37"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Atribuicao_TIR!C47:G52"
+ },
+ {
+  "op": "bold",
+  "sheet": "Atribuicao_TIR",
+  "rng": "B46"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Atribuicao_TIR!C56:G61"
+ },
+ {
+  "op": "bold",
+  "sheet": "Atribuicao_TIR",
+  "rng": "B55"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Atribuicao_TIR!C65:G70"
+ },
+ {
+  "op": "bold",
+  "sheet": "Atribuicao_TIR",
+  "rng": "B64"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Atribuicao_TIR!C74:G79"
+ },
+ {
+  "op": "bold",
+  "sheet": "Atribuicao_TIR",
+  "rng": "B73"
+ },
+ {
+  "op": "bold",
+  "sheet": "Atribuicao_TIR",
+  "rng": "B1"
+ },
+ {
+  "op": "bold",
+  "sheet": "Atribuicao_TIR",
+  "rng": "B7"
+ },
+ {
+  "op": "bold",
+  "sheet": "Atribuicao_TIR",
+  "rng": "B21"
+ },
+ {
+  "op": "bold",
+  "sheet": "Atribuicao_TIR",
+  "rng": "B30"
+ },
+ {
+  "op": "bold",
+  "sheet": "Atribuicao_TIR",
+  "rng": "B35"
+ },
+ {
+  "op": "bold",
+  "sheet": "Atribuicao_TIR",
+  "rng": "B36:G36"
+ },
+ {
+  "op": "bold",
+  "sheet": "Atribuicao_TIR",
+  "rng": "B83"
+ },
+ {
+  "op": "bold",
+  "sheet": "Atribuicao_TIR",
+  "rng": "B84:H84"
+ },
+ {
+  "op": "bold",
+  "sheet": "Atribuicao_TIR",
+  "rng": "B94"
+ },
+ {
+  "op": "bold",
+  "sheet": "Atribuicao_TIR",
+  "rng": "B95:G95"
+ },
+ {
+  "op": "bold",
+  "sheet": "Atribuicao_TIR",
+  "rng": "B104"
+ },
+ {
+  "op": "colw",
+  "sheet": "Atribuicao_TIR",
+  "col": "B",
+  "w": 62
+ },
+ {
+  "op": "colw",
+  "sheet": "Atribuicao_TIR",
+  "col": "C",
+  "w": 20
+ },
+ {
+  "op": "colw",
+  "sheet": "Atribuicao_TIR",
+  "col": "D:H",
+  "w": 20
+ },
+ {
+  "op": "colw",
+  "sheet": "Atribuicao_TIR",
+  "col": "J",
+  "w": 52
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E34",
+  "v": "=D34/$D$40"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E35",
+  "v": "=D35/$D$40"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E36",
+  "v": "=D36/$D$40"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E37",
+  "v": "=D37/$D$40"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E38",
+  "v": "=D38/$D$40"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "F36",
+  "v": "Caixa retido (desalavancagem), após o payout de 100% do FCFE a partir de 2027"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "C39",
+  "v": "Dividendos recebidos pelo fundo"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "D39",
+  "v": "=SUM(F11:J11)"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E39",
+  "v": "=D39/$D$40"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "F39",
+  "v": "Distribuições ao fundo, 2027-2031"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "C40",
+  "v": "Total value creation"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "D40",
+  "v": "=SUM(D34:D39)"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E40",
+  "v": "=SUM(E34:E39)"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "F40",
+  "v": "Fund proceeds plus dividends less fund equity"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "C41",
+  "v": "Check: bridge less sponsor gain"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "D41",
+  "v": "=D40-(SUM(F11:J11)+J14+E10)"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "E41",
+  "v": "=IF(ABS(D41)<0.001,\"OK\",\"FAIL\")"
+ },
+ {
+  "op": "set",
+  "sheet": "Returns",
+  "cell": "F41",
+  "v": "Must be zero"
+ },
+ {
+  "op": "set",
+  "sheet": "Checks",
+  "cell": "D14",
+  "v": "=Returns!D41"
+ }
+]

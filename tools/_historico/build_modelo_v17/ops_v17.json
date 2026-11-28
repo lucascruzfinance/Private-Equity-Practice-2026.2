@@ -1,0 +1,4814 @@
+[
+ {
+  "op": "addsheet",
+  "name": "Teses_v2",
+  "after": "Atribuicao_TIR"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B120",
+  "v": "H. Insumos por passo K (tabela de dados; entrada = D4): FCFE e float do motor"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "D121",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "E121",
+  "v": 1
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "F121",
+  "v": 2
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "G121",
+  "v": 3
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "H121",
+  "v": 4
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B122",
+  "v": "FCFE 2027E (R$ mm)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C122",
+  "v": "='BMOB Standalone Model'!H91"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B123",
+  "v": "FCFE 2028E"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C123",
+  "v": "='BMOB Standalone Model'!I91"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B124",
+  "v": "FCFE 2029E"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C124",
+  "v": "='BMOB Standalone Model'!J91"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B125",
+  "v": "FCFE 2030E"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C125",
+  "v": "='BMOB Standalone Model'!K91"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B126",
+  "v": "FCFE 2031E"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C126",
+  "v": "='BMOB Standalone Model'!L91"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B127",
+  "v": "Float 2026E (R$ mm)"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C127",
+  "v": "='BMOB Standalone Model'!G65"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B128",
+  "v": "Float 2027E"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C128",
+  "v": "='BMOB Standalone Model'!H65"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B129",
+  "v": "Float 2028E"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C129",
+  "v": "='BMOB Standalone Model'!I65"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B130",
+  "v": "Float 2029E"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C130",
+  "v": "='BMOB Standalone Model'!J65"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B131",
+  "v": "Float 2030E"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C131",
+  "v": "='BMOB Standalone Model'!K65"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "B132",
+  "v": "Float 2031E"
+ },
+ {
+  "op": "set",
+  "sheet": "Atribuicao_TIR",
+  "cell": "C132",
+  "v": "='BMOB Standalone Model'!L65"
+ },
+ {
+  "op": "table",
+  "sheet": "Atribuicao_TIR",
+  "rng": "C121:H132",
+  "rowinput": "D4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B1",
+  "v": "Teses reescritas (v1.7): T3 Capital = caixa ocioso + float financiado por recebíveis + BNDES subsidiado"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B2",
+  "v": "Sobreposição sobre o caso do fundo (K=3, payout 100% do FCFE). A base reproduz Atribuicao_TIR!G9. T1 e T2 vêm de Atribuicao_TIR §E."
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B4",
+  "v": "M_acq (memo): múltiplo implícito pago pela Paytime, 100% (= C11)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C4",
+  "v": "=C11"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B5",
+  "v": "Paytime: caixa pago + escrow pelos 50,1% (R$ mm) [DADOS §16: 18,971 + 9,125]"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C5",
+  "v": 28.096
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B6",
+  "v": "Paytime: participação adquirida [DADOS §16]"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C6",
+  "v": 0.501
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B7",
+  "v": "Paytime: opções sobre os 49,9%, valor justo 2025 (R$ mm) [DADOS §10.5]"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C7",
+  "v": 127.376
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B8",
+  "v": "Paytime: receita líquida 9M25 (R$ mm) [DADOS §16]"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C8",
+  "v": 57.9
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B9",
+  "v": "Paytime: margem EBITDA 2025, aproximada [DADOS §16]"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C9",
+  "v": 0.2
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B10",
+  "v": "Paytime: EBITDA anualizado (R$ mm) = receita 9M25 × 4/3 × margem"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C10",
+  "v": "=C8*4/3*C9"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B11",
+  "v": "Paytime: múltiplo implícito, 100% = (caixa + escrow + opções) / EBITDA anualizado"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C11",
+  "v": "=(C5+C7)/C10"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B12",
+  "v": "κ: conversão FCFE / EBITDA, 2031E, fundo K=3 [est]"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C12",
+  "v": "=Atribuicao_TIR!G126/Atribuicao_TIR!G11"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B13",
+  "v": "α: adiantamento sobre o float líquido (cessão de recebíveis de cartão) [est]"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C13",
+  "v": 0.8
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B14",
+  "v": "Spread da cessão sobre a taxa de caixa [est]"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C14",
+  "v": 0.02
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B15",
+  "v": "Custo da cessão, pré-IR = cash yield + spread"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C15",
+  "v": "=Scenarios!H12+C14"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B16",
+  "v": "Custo do BNDES, pré-IR (Scenarios!H13)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C16",
+  "v": "=Scenarios!H13"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B17",
+  "v": "BNDES contratado e não sacado (R$ mm) [DADOS §10.4: 65,716 − 19,700]"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C17",
+  "v": 46.016
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B18",
+  "v": "Caixa líquido ajustado distribuído em 2027 (R$ mm) [Deal!F16; DADOS §10.5]"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C18",
+  "v": "=Deal!F16"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B19",
+  "v": "Cash yield (Scenarios!H12)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C19",
+  "v": "=Scenarios!H12"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B20",
+  "v": "Alíquota de IR (Scenarios!H10)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C20",
+  "v": "=Scenarios!H10"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B21",
+  "v": "s: participação econômica do fundo"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C21",
+  "v": "=Atribuicao_TIR!K5"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B22",
+  "v": "m_out: múltiplo de saída (= entrada)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C22",
+  "v": "=Atribuicao_TIR!K9"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B23",
+  "v": "EBITDA normalizado 2031E, fundo K=3 (R$ mm)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C23",
+  "v": "=Atribuicao_TIR!G11"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B24",
+  "v": "Dívida líquida ampliada 2031E, fundo K=3 (R$ mm; − = caixa líquido)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C24",
+  "v": "=Atribuicao_TIR!G12"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B25",
+  "v": "F: investimento do fundo (R$ mm)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C25",
+  "v": "=Atribuicao_TIR!K4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B28",
+  "v": "Resumo por caso"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B29",
+  "v": "Bolt-on ativo (1 = sim)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B30",
+  "v": "Float com recebíveis ativo (1 = sim)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B31",
+  "v": "BNDES ativo (1 = sim)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B32",
+  "v": "Caixa ocioso ativo (1 = sim)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C28",
+  "v": "Base: fundo v1.6"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C29",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C30",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C31",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C32",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D28",
+  "v": "T3a: caixa ocioso"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D29",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D30",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D31",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D32",
+  "v": 1
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E28",
+  "v": "T3b: float com recebíveis"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E29",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E30",
+  "v": 1
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E31",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E32",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F28",
+  "v": "T3c: BNDES subsidiado"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F29",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F30",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F31",
+  "v": 1
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F32",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G28",
+  "v": "T3: capital completa"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G29",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G30",
+  "v": 1
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G31",
+  "v": 1
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G32",
+  "v": 1
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H28",
+  "v": "Memo: bolt-on ao preço da Paytime"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H29",
+  "v": 1
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H30",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H31",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H32",
+  "v": 0
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B33",
+  "v": "TIR do fundo"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B34",
+  "v": "MOIC"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B35",
+  "v": "Δ TIR vs fundo v1.6 (p.p.)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B36",
+  "v": "Δ TIR vs standalone (p.p.)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B37",
+  "v": "Check: base = Atribuicao_TIR!G9 (deve ser 0)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B40",
+  "v": "=\"Caso: \"&C28"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B41",
+  "v": "Data"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C41",
+  "v": "Ano"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D41",
+  "v": "FCFE K=3"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E41",
+  "v": "Float K=3"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F41",
+  "v": "Saldo cessão de recebíveis"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G41",
+  "v": "Saldo BNDES adicional"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H41",
+  "v": "Juros após IR"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I41",
+  "v": "Caixa ocioso: distribuição − rendimento perdido"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J41",
+  "v": "Caixa do equity antes de M&A"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K41",
+  "v": "Reinvestido em bolt-on"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L41",
+  "v": "EBITDA adquirido (estoque)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M41",
+  "v": "Distribuição ao fundo (× s)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N41",
+  "v": "Fluxo do fundo"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B42",
+  "v": "=Returns!E17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N42",
+  "v": "=-$C$25"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B43",
+  "v": "=Returns!F17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C43",
+  "v": 2027
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D43",
+  "v": "=Atribuicao_TIR!$G$122"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E43",
+  "v": "=Atribuicao_TIR!$G$128"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F43",
+  "v": "=$C$30*$C$13*E43"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G43",
+  "v": "=$C$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H43",
+  "v": "=($C$15*(0+F43)/2+$C$16*(0+G43)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I43",
+  "v": "=$C$32*($C$18-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J43",
+  "v": "=D43+(F43-0)+(G43-0)-H43+I43"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K43",
+  "v": "=$C$29*MAX(0,J43+$C$12*0)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L43",
+  "v": "=0+K43/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M43",
+  "v": "=(1-$C$29)*MAX(0,J43)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N43",
+  "v": "=M43+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B44",
+  "v": "=Returns!G17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C44",
+  "v": 2028
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D44",
+  "v": "=Atribuicao_TIR!$G$123"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E44",
+  "v": "=Atribuicao_TIR!$G$129"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F44",
+  "v": "=$C$30*$C$13*E44"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G44",
+  "v": "=$C$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H44",
+  "v": "=($C$15*(F43+F44)/2+$C$16*(G43+G44)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I44",
+  "v": "=$C$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J44",
+  "v": "=D44+(F44-F43)+(G44-G43)-H44+I44"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K44",
+  "v": "=$C$29*MAX(0,J44+$C$12*L43)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L44",
+  "v": "=L43+K44/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M44",
+  "v": "=(1-$C$29)*MAX(0,J44)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N44",
+  "v": "=M44+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B45",
+  "v": "=Returns!H17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C45",
+  "v": 2029
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D45",
+  "v": "=Atribuicao_TIR!$G$124"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E45",
+  "v": "=Atribuicao_TIR!$G$130"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F45",
+  "v": "=$C$30*$C$13*E45"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G45",
+  "v": "=$C$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H45",
+  "v": "=($C$15*(F44+F45)/2+$C$16*(G44+G45)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I45",
+  "v": "=$C$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J45",
+  "v": "=D45+(F45-F44)+(G45-G44)-H45+I45"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K45",
+  "v": "=$C$29*MAX(0,J45+$C$12*L44)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L45",
+  "v": "=L44+K45/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M45",
+  "v": "=(1-$C$29)*MAX(0,J45)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N45",
+  "v": "=M45+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B46",
+  "v": "=Returns!I17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C46",
+  "v": 2030
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D46",
+  "v": "=Atribuicao_TIR!$G$125"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E46",
+  "v": "=Atribuicao_TIR!$G$131"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F46",
+  "v": "=$C$30*$C$13*E46"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G46",
+  "v": "=$C$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H46",
+  "v": "=($C$15*(F45+F46)/2+$C$16*(G45+G46)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I46",
+  "v": "=$C$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J46",
+  "v": "=D46+(F46-F45)+(G46-G45)-H46+I46"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K46",
+  "v": "=$C$29*MAX(0,J46+$C$12*L45)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L46",
+  "v": "=L45+K46/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M46",
+  "v": "=(1-$C$29)*MAX(0,J46)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N46",
+  "v": "=M46+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B47",
+  "v": "=Returns!J17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C47",
+  "v": 2031
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D47",
+  "v": "=Atribuicao_TIR!$G$126"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E47",
+  "v": "=Atribuicao_TIR!$G$132"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F47",
+  "v": "=$C$30*$C$13*E47"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G47",
+  "v": "=$C$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H47",
+  "v": "=($C$15*(F46+F47)/2+$C$16*(G46+G47)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I47",
+  "v": "=$C$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J47",
+  "v": "=D47+(F47-F46)+(G47-G46)-H47+I47"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K47",
+  "v": "=$C$29*MAX(0,J47+$C$12*L46)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L47",
+  "v": "=L46+K47/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M47",
+  "v": "=(1-$C$29)*MAX(0,J47)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N47",
+  "v": "=M47+$N$48"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B48",
+  "v": "Valor de saída ao fundo = s × [m_out × (EBITDA + adquirido) − dívida líquida − cessão − BNDES − caixa distribuído]"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N48",
+  "v": "=$C$21*($C$22*($C$23+L47)-$C$24-F47-G47-$C$32*$C$18)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B49",
+  "v": "TIR do fundo"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N49",
+  "v": "=XIRR(N42:N47,B42:B47)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B50",
+  "v": "MOIC"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N50",
+  "v": "=(SUM(M43:M47)+N48)/$C$25"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C33",
+  "v": "=N49"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C34",
+  "v": "=N50"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C35",
+  "v": "=C33-$C$33"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C36",
+  "v": "=C33-Atribuicao_TIR!$D$9"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!E17",
+  "dst": "Teses_v2!B42:B47"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Teses_v2!D43:N48"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Teses_v2!N42"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Teses_v2!N49"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F15",
+  "dst": "Teses_v2!N50"
+ },
+ {
+  "op": "bold",
+  "sheet": "Teses_v2",
+  "rng": "B40"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B56",
+  "v": "=\"Caso: \"&D28"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B57",
+  "v": "Data"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C57",
+  "v": "Ano"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D57",
+  "v": "FCFE K=3"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E57",
+  "v": "Float K=3"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F57",
+  "v": "Saldo cessão de recebíveis"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G57",
+  "v": "Saldo BNDES adicional"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H57",
+  "v": "Juros após IR"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I57",
+  "v": "Caixa ocioso: distribuição − rendimento perdido"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J57",
+  "v": "Caixa do equity antes de M&A"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K57",
+  "v": "Reinvestido em bolt-on"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L57",
+  "v": "EBITDA adquirido (estoque)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M57",
+  "v": "Distribuição ao fundo (× s)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N57",
+  "v": "Fluxo do fundo"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B58",
+  "v": "=Returns!E17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N58",
+  "v": "=-$C$25"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B59",
+  "v": "=Returns!F17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C59",
+  "v": 2027
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D59",
+  "v": "=Atribuicao_TIR!$G$122"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E59",
+  "v": "=Atribuicao_TIR!$G$128"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F59",
+  "v": "=$D$30*$C$13*E59"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G59",
+  "v": "=$D$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H59",
+  "v": "=($C$15*(0+F59)/2+$C$16*(0+G59)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I59",
+  "v": "=$D$32*($C$18-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J59",
+  "v": "=D59+(F59-0)+(G59-0)-H59+I59"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K59",
+  "v": "=$D$29*MAX(0,J59+$C$12*0)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L59",
+  "v": "=0+K59/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M59",
+  "v": "=(1-$D$29)*MAX(0,J59)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N59",
+  "v": "=M59+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B60",
+  "v": "=Returns!G17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C60",
+  "v": 2028
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D60",
+  "v": "=Atribuicao_TIR!$G$123"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E60",
+  "v": "=Atribuicao_TIR!$G$129"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F60",
+  "v": "=$D$30*$C$13*E60"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G60",
+  "v": "=$D$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H60",
+  "v": "=($C$15*(F59+F60)/2+$C$16*(G59+G60)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I60",
+  "v": "=$D$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J60",
+  "v": "=D60+(F60-F59)+(G60-G59)-H60+I60"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K60",
+  "v": "=$D$29*MAX(0,J60+$C$12*L59)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L60",
+  "v": "=L59+K60/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M60",
+  "v": "=(1-$D$29)*MAX(0,J60)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N60",
+  "v": "=M60+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B61",
+  "v": "=Returns!H17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C61",
+  "v": 2029
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D61",
+  "v": "=Atribuicao_TIR!$G$124"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E61",
+  "v": "=Atribuicao_TIR!$G$130"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F61",
+  "v": "=$D$30*$C$13*E61"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G61",
+  "v": "=$D$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H61",
+  "v": "=($C$15*(F60+F61)/2+$C$16*(G60+G61)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I61",
+  "v": "=$D$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J61",
+  "v": "=D61+(F61-F60)+(G61-G60)-H61+I61"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K61",
+  "v": "=$D$29*MAX(0,J61+$C$12*L60)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L61",
+  "v": "=L60+K61/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M61",
+  "v": "=(1-$D$29)*MAX(0,J61)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N61",
+  "v": "=M61+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B62",
+  "v": "=Returns!I17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C62",
+  "v": 2030
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D62",
+  "v": "=Atribuicao_TIR!$G$125"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E62",
+  "v": "=Atribuicao_TIR!$G$131"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F62",
+  "v": "=$D$30*$C$13*E62"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G62",
+  "v": "=$D$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H62",
+  "v": "=($C$15*(F61+F62)/2+$C$16*(G61+G62)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I62",
+  "v": "=$D$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J62",
+  "v": "=D62+(F62-F61)+(G62-G61)-H62+I62"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K62",
+  "v": "=$D$29*MAX(0,J62+$C$12*L61)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L62",
+  "v": "=L61+K62/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M62",
+  "v": "=(1-$D$29)*MAX(0,J62)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N62",
+  "v": "=M62+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B63",
+  "v": "=Returns!J17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C63",
+  "v": 2031
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D63",
+  "v": "=Atribuicao_TIR!$G$126"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E63",
+  "v": "=Atribuicao_TIR!$G$132"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F63",
+  "v": "=$D$30*$C$13*E63"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G63",
+  "v": "=$D$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H63",
+  "v": "=($C$15*(F62+F63)/2+$C$16*(G62+G63)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I63",
+  "v": "=$D$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J63",
+  "v": "=D63+(F63-F62)+(G63-G62)-H63+I63"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K63",
+  "v": "=$D$29*MAX(0,J63+$C$12*L62)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L63",
+  "v": "=L62+K63/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M63",
+  "v": "=(1-$D$29)*MAX(0,J63)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N63",
+  "v": "=M63+$N$64"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B64",
+  "v": "Valor de saída ao fundo = s × [m_out × (EBITDA + adquirido) − dívida líquida − cessão − BNDES − caixa distribuído]"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N64",
+  "v": "=$C$21*($C$22*($C$23+L63)-$C$24-F63-G63-$D$32*$C$18)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B65",
+  "v": "TIR do fundo"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N65",
+  "v": "=XIRR(N58:N63,B58:B63)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B66",
+  "v": "MOIC"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N66",
+  "v": "=(SUM(M59:M63)+N64)/$C$25"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D33",
+  "v": "=N65"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D34",
+  "v": "=N66"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D35",
+  "v": "=D33-$C$33"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D36",
+  "v": "=D33-Atribuicao_TIR!$D$9"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!E17",
+  "dst": "Teses_v2!B58:B63"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Teses_v2!D59:N64"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Teses_v2!N58"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Teses_v2!N65"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F15",
+  "dst": "Teses_v2!N66"
+ },
+ {
+  "op": "bold",
+  "sheet": "Teses_v2",
+  "rng": "B56"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B72",
+  "v": "=\"Caso: \"&E28"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B73",
+  "v": "Data"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C73",
+  "v": "Ano"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D73",
+  "v": "FCFE K=3"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E73",
+  "v": "Float K=3"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F73",
+  "v": "Saldo cessão de recebíveis"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G73",
+  "v": "Saldo BNDES adicional"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H73",
+  "v": "Juros após IR"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I73",
+  "v": "Caixa ocioso: distribuição − rendimento perdido"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J73",
+  "v": "Caixa do equity antes de M&A"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K73",
+  "v": "Reinvestido em bolt-on"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L73",
+  "v": "EBITDA adquirido (estoque)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M73",
+  "v": "Distribuição ao fundo (× s)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N73",
+  "v": "Fluxo do fundo"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B74",
+  "v": "=Returns!E17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N74",
+  "v": "=-$C$25"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B75",
+  "v": "=Returns!F17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C75",
+  "v": 2027
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D75",
+  "v": "=Atribuicao_TIR!$G$122"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E75",
+  "v": "=Atribuicao_TIR!$G$128"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F75",
+  "v": "=$E$30*$C$13*E75"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G75",
+  "v": "=$E$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H75",
+  "v": "=($C$15*(0+F75)/2+$C$16*(0+G75)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I75",
+  "v": "=$E$32*($C$18-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J75",
+  "v": "=D75+(F75-0)+(G75-0)-H75+I75"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K75",
+  "v": "=$E$29*MAX(0,J75+$C$12*0)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L75",
+  "v": "=0+K75/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M75",
+  "v": "=(1-$E$29)*MAX(0,J75)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N75",
+  "v": "=M75+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B76",
+  "v": "=Returns!G17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C76",
+  "v": 2028
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D76",
+  "v": "=Atribuicao_TIR!$G$123"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E76",
+  "v": "=Atribuicao_TIR!$G$129"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F76",
+  "v": "=$E$30*$C$13*E76"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G76",
+  "v": "=$E$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H76",
+  "v": "=($C$15*(F75+F76)/2+$C$16*(G75+G76)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I76",
+  "v": "=$E$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J76",
+  "v": "=D76+(F76-F75)+(G76-G75)-H76+I76"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K76",
+  "v": "=$E$29*MAX(0,J76+$C$12*L75)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L76",
+  "v": "=L75+K76/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M76",
+  "v": "=(1-$E$29)*MAX(0,J76)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N76",
+  "v": "=M76+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B77",
+  "v": "=Returns!H17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C77",
+  "v": 2029
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D77",
+  "v": "=Atribuicao_TIR!$G$124"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E77",
+  "v": "=Atribuicao_TIR!$G$130"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F77",
+  "v": "=$E$30*$C$13*E77"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G77",
+  "v": "=$E$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H77",
+  "v": "=($C$15*(F76+F77)/2+$C$16*(G76+G77)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I77",
+  "v": "=$E$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J77",
+  "v": "=D77+(F77-F76)+(G77-G76)-H77+I77"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K77",
+  "v": "=$E$29*MAX(0,J77+$C$12*L76)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L77",
+  "v": "=L76+K77/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M77",
+  "v": "=(1-$E$29)*MAX(0,J77)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N77",
+  "v": "=M77+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B78",
+  "v": "=Returns!I17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C78",
+  "v": 2030
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D78",
+  "v": "=Atribuicao_TIR!$G$125"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E78",
+  "v": "=Atribuicao_TIR!$G$131"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F78",
+  "v": "=$E$30*$C$13*E78"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G78",
+  "v": "=$E$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H78",
+  "v": "=($C$15*(F77+F78)/2+$C$16*(G77+G78)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I78",
+  "v": "=$E$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J78",
+  "v": "=D78+(F78-F77)+(G78-G77)-H78+I78"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K78",
+  "v": "=$E$29*MAX(0,J78+$C$12*L77)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L78",
+  "v": "=L77+K78/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M78",
+  "v": "=(1-$E$29)*MAX(0,J78)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N78",
+  "v": "=M78+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B79",
+  "v": "=Returns!J17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C79",
+  "v": 2031
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D79",
+  "v": "=Atribuicao_TIR!$G$126"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E79",
+  "v": "=Atribuicao_TIR!$G$132"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F79",
+  "v": "=$E$30*$C$13*E79"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G79",
+  "v": "=$E$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H79",
+  "v": "=($C$15*(F78+F79)/2+$C$16*(G78+G79)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I79",
+  "v": "=$E$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J79",
+  "v": "=D79+(F79-F78)+(G79-G78)-H79+I79"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K79",
+  "v": "=$E$29*MAX(0,J79+$C$12*L78)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L79",
+  "v": "=L78+K79/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M79",
+  "v": "=(1-$E$29)*MAX(0,J79)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N79",
+  "v": "=M79+$N$80"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B80",
+  "v": "Valor de saída ao fundo = s × [m_out × (EBITDA + adquirido) − dívida líquida − cessão − BNDES − caixa distribuído]"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N80",
+  "v": "=$C$21*($C$22*($C$23+L79)-$C$24-F79-G79-$E$32*$C$18)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B81",
+  "v": "TIR do fundo"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N81",
+  "v": "=XIRR(N74:N79,B74:B79)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B82",
+  "v": "MOIC"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N82",
+  "v": "=(SUM(M75:M79)+N80)/$C$25"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E33",
+  "v": "=N81"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E34",
+  "v": "=N82"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E35",
+  "v": "=E33-$C$33"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E36",
+  "v": "=E33-Atribuicao_TIR!$D$9"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!E17",
+  "dst": "Teses_v2!B74:B79"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Teses_v2!D75:N80"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Teses_v2!N74"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Teses_v2!N81"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F15",
+  "dst": "Teses_v2!N82"
+ },
+ {
+  "op": "bold",
+  "sheet": "Teses_v2",
+  "rng": "B72"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B88",
+  "v": "=\"Caso: \"&F28"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B89",
+  "v": "Data"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C89",
+  "v": "Ano"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D89",
+  "v": "FCFE K=3"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E89",
+  "v": "Float K=3"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F89",
+  "v": "Saldo cessão de recebíveis"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G89",
+  "v": "Saldo BNDES adicional"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H89",
+  "v": "Juros após IR"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I89",
+  "v": "Caixa ocioso: distribuição − rendimento perdido"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J89",
+  "v": "Caixa do equity antes de M&A"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K89",
+  "v": "Reinvestido em bolt-on"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L89",
+  "v": "EBITDA adquirido (estoque)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M89",
+  "v": "Distribuição ao fundo (× s)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N89",
+  "v": "Fluxo do fundo"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B90",
+  "v": "=Returns!E17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N90",
+  "v": "=-$C$25"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B91",
+  "v": "=Returns!F17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C91",
+  "v": 2027
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D91",
+  "v": "=Atribuicao_TIR!$G$122"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E91",
+  "v": "=Atribuicao_TIR!$G$128"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F91",
+  "v": "=$F$30*$C$13*E91"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G91",
+  "v": "=$F$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H91",
+  "v": "=($C$15*(0+F91)/2+$C$16*(0+G91)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I91",
+  "v": "=$F$32*($C$18-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J91",
+  "v": "=D91+(F91-0)+(G91-0)-H91+I91"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K91",
+  "v": "=$F$29*MAX(0,J91+$C$12*0)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L91",
+  "v": "=0+K91/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M91",
+  "v": "=(1-$F$29)*MAX(0,J91)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N91",
+  "v": "=M91+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B92",
+  "v": "=Returns!G17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C92",
+  "v": 2028
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D92",
+  "v": "=Atribuicao_TIR!$G$123"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E92",
+  "v": "=Atribuicao_TIR!$G$129"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F92",
+  "v": "=$F$30*$C$13*E92"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G92",
+  "v": "=$F$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H92",
+  "v": "=($C$15*(F91+F92)/2+$C$16*(G91+G92)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I92",
+  "v": "=$F$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J92",
+  "v": "=D92+(F92-F91)+(G92-G91)-H92+I92"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K92",
+  "v": "=$F$29*MAX(0,J92+$C$12*L91)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L92",
+  "v": "=L91+K92/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M92",
+  "v": "=(1-$F$29)*MAX(0,J92)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N92",
+  "v": "=M92+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B93",
+  "v": "=Returns!H17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C93",
+  "v": 2029
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D93",
+  "v": "=Atribuicao_TIR!$G$124"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E93",
+  "v": "=Atribuicao_TIR!$G$130"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F93",
+  "v": "=$F$30*$C$13*E93"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G93",
+  "v": "=$F$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H93",
+  "v": "=($C$15*(F92+F93)/2+$C$16*(G92+G93)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I93",
+  "v": "=$F$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J93",
+  "v": "=D93+(F93-F92)+(G93-G92)-H93+I93"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K93",
+  "v": "=$F$29*MAX(0,J93+$C$12*L92)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L93",
+  "v": "=L92+K93/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M93",
+  "v": "=(1-$F$29)*MAX(0,J93)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N93",
+  "v": "=M93+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B94",
+  "v": "=Returns!I17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C94",
+  "v": 2030
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D94",
+  "v": "=Atribuicao_TIR!$G$125"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E94",
+  "v": "=Atribuicao_TIR!$G$131"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F94",
+  "v": "=$F$30*$C$13*E94"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G94",
+  "v": "=$F$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H94",
+  "v": "=($C$15*(F93+F94)/2+$C$16*(G93+G94)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I94",
+  "v": "=$F$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J94",
+  "v": "=D94+(F94-F93)+(G94-G93)-H94+I94"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K94",
+  "v": "=$F$29*MAX(0,J94+$C$12*L93)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L94",
+  "v": "=L93+K94/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M94",
+  "v": "=(1-$F$29)*MAX(0,J94)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N94",
+  "v": "=M94+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B95",
+  "v": "=Returns!J17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C95",
+  "v": 2031
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D95",
+  "v": "=Atribuicao_TIR!$G$126"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E95",
+  "v": "=Atribuicao_TIR!$G$132"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F95",
+  "v": "=$F$30*$C$13*E95"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G95",
+  "v": "=$F$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H95",
+  "v": "=($C$15*(F94+F95)/2+$C$16*(G94+G95)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I95",
+  "v": "=$F$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J95",
+  "v": "=D95+(F95-F94)+(G95-G94)-H95+I95"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K95",
+  "v": "=$F$29*MAX(0,J95+$C$12*L94)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L95",
+  "v": "=L94+K95/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M95",
+  "v": "=(1-$F$29)*MAX(0,J95)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N95",
+  "v": "=M95+$N$96"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B96",
+  "v": "Valor de saída ao fundo = s × [m_out × (EBITDA + adquirido) − dívida líquida − cessão − BNDES − caixa distribuído]"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N96",
+  "v": "=$C$21*($C$22*($C$23+L95)-$C$24-F95-G95-$F$32*$C$18)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B97",
+  "v": "TIR do fundo"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N97",
+  "v": "=XIRR(N90:N95,B90:B95)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B98",
+  "v": "MOIC"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N98",
+  "v": "=(SUM(M91:M95)+N96)/$C$25"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F33",
+  "v": "=N97"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F34",
+  "v": "=N98"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F35",
+  "v": "=F33-$C$33"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F36",
+  "v": "=F33-Atribuicao_TIR!$D$9"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!E17",
+  "dst": "Teses_v2!B90:B95"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Teses_v2!D91:N96"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Teses_v2!N90"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Teses_v2!N97"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F15",
+  "dst": "Teses_v2!N98"
+ },
+ {
+  "op": "bold",
+  "sheet": "Teses_v2",
+  "rng": "B88"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B104",
+  "v": "=\"Caso: \"&G28"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B105",
+  "v": "Data"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C105",
+  "v": "Ano"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D105",
+  "v": "FCFE K=3"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E105",
+  "v": "Float K=3"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F105",
+  "v": "Saldo cessão de recebíveis"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G105",
+  "v": "Saldo BNDES adicional"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H105",
+  "v": "Juros após IR"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I105",
+  "v": "Caixa ocioso: distribuição − rendimento perdido"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J105",
+  "v": "Caixa do equity antes de M&A"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K105",
+  "v": "Reinvestido em bolt-on"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L105",
+  "v": "EBITDA adquirido (estoque)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M105",
+  "v": "Distribuição ao fundo (× s)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N105",
+  "v": "Fluxo do fundo"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B106",
+  "v": "=Returns!E17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N106",
+  "v": "=-$C$25"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B107",
+  "v": "=Returns!F17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C107",
+  "v": 2027
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D107",
+  "v": "=Atribuicao_TIR!$G$122"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E107",
+  "v": "=Atribuicao_TIR!$G$128"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F107",
+  "v": "=$G$30*$C$13*E107"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G107",
+  "v": "=$G$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H107",
+  "v": "=($C$15*(0+F107)/2+$C$16*(0+G107)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I107",
+  "v": "=$G$32*($C$18-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J107",
+  "v": "=D107+(F107-0)+(G107-0)-H107+I107"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K107",
+  "v": "=$G$29*MAX(0,J107+$C$12*0)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L107",
+  "v": "=0+K107/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M107",
+  "v": "=(1-$G$29)*MAX(0,J107)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N107",
+  "v": "=M107+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B108",
+  "v": "=Returns!G17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C108",
+  "v": 2028
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D108",
+  "v": "=Atribuicao_TIR!$G$123"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E108",
+  "v": "=Atribuicao_TIR!$G$129"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F108",
+  "v": "=$G$30*$C$13*E108"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G108",
+  "v": "=$G$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H108",
+  "v": "=($C$15*(F107+F108)/2+$C$16*(G107+G108)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I108",
+  "v": "=$G$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J108",
+  "v": "=D108+(F108-F107)+(G108-G107)-H108+I108"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K108",
+  "v": "=$G$29*MAX(0,J108+$C$12*L107)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L108",
+  "v": "=L107+K108/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M108",
+  "v": "=(1-$G$29)*MAX(0,J108)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N108",
+  "v": "=M108+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B109",
+  "v": "=Returns!H17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C109",
+  "v": 2029
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D109",
+  "v": "=Atribuicao_TIR!$G$124"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E109",
+  "v": "=Atribuicao_TIR!$G$130"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F109",
+  "v": "=$G$30*$C$13*E109"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G109",
+  "v": "=$G$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H109",
+  "v": "=($C$15*(F108+F109)/2+$C$16*(G108+G109)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I109",
+  "v": "=$G$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J109",
+  "v": "=D109+(F109-F108)+(G109-G108)-H109+I109"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K109",
+  "v": "=$G$29*MAX(0,J109+$C$12*L108)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L109",
+  "v": "=L108+K109/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M109",
+  "v": "=(1-$G$29)*MAX(0,J109)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N109",
+  "v": "=M109+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B110",
+  "v": "=Returns!I17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C110",
+  "v": 2030
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D110",
+  "v": "=Atribuicao_TIR!$G$125"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E110",
+  "v": "=Atribuicao_TIR!$G$131"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F110",
+  "v": "=$G$30*$C$13*E110"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G110",
+  "v": "=$G$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H110",
+  "v": "=($C$15*(F109+F110)/2+$C$16*(G109+G110)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I110",
+  "v": "=$G$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J110",
+  "v": "=D110+(F110-F109)+(G110-G109)-H110+I110"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K110",
+  "v": "=$G$29*MAX(0,J110+$C$12*L109)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L110",
+  "v": "=L109+K110/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M110",
+  "v": "=(1-$G$29)*MAX(0,J110)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N110",
+  "v": "=M110+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B111",
+  "v": "=Returns!J17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C111",
+  "v": 2031
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D111",
+  "v": "=Atribuicao_TIR!$G$126"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E111",
+  "v": "=Atribuicao_TIR!$G$132"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F111",
+  "v": "=$G$30*$C$13*E111"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G111",
+  "v": "=$G$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H111",
+  "v": "=($C$15*(F110+F111)/2+$C$16*(G110+G111)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I111",
+  "v": "=$G$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J111",
+  "v": "=D111+(F111-F110)+(G111-G110)-H111+I111"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K111",
+  "v": "=$G$29*MAX(0,J111+$C$12*L110)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L111",
+  "v": "=L110+K111/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M111",
+  "v": "=(1-$G$29)*MAX(0,J111)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N111",
+  "v": "=M111+$N$112"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B112",
+  "v": "Valor de saída ao fundo = s × [m_out × (EBITDA + adquirido) − dívida líquida − cessão − BNDES − caixa distribuído]"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N112",
+  "v": "=$C$21*($C$22*($C$23+L111)-$C$24-F111-G111-$G$32*$C$18)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B113",
+  "v": "TIR do fundo"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N113",
+  "v": "=XIRR(N106:N111,B106:B111)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B114",
+  "v": "MOIC"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N114",
+  "v": "=(SUM(M107:M111)+N112)/$C$25"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G33",
+  "v": "=N113"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G34",
+  "v": "=N114"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G35",
+  "v": "=G33-$C$33"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G36",
+  "v": "=G33-Atribuicao_TIR!$D$9"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!E17",
+  "dst": "Teses_v2!B106:B111"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Teses_v2!D107:N112"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Teses_v2!N106"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Teses_v2!N113"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F15",
+  "dst": "Teses_v2!N114"
+ },
+ {
+  "op": "bold",
+  "sheet": "Teses_v2",
+  "rng": "B104"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B120",
+  "v": "=\"Caso: \"&H28"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B121",
+  "v": "Data"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C121",
+  "v": "Ano"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D121",
+  "v": "FCFE K=3"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E121",
+  "v": "Float K=3"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F121",
+  "v": "Saldo cessão de recebíveis"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G121",
+  "v": "Saldo BNDES adicional"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H121",
+  "v": "Juros após IR"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I121",
+  "v": "Caixa ocioso: distribuição − rendimento perdido"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J121",
+  "v": "Caixa do equity antes de M&A"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K121",
+  "v": "Reinvestido em bolt-on"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L121",
+  "v": "EBITDA adquirido (estoque)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M121",
+  "v": "Distribuição ao fundo (× s)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N121",
+  "v": "Fluxo do fundo"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B122",
+  "v": "=Returns!E17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N122",
+  "v": "=-$C$25"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B123",
+  "v": "=Returns!F17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C123",
+  "v": 2027
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D123",
+  "v": "=Atribuicao_TIR!$G$122"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E123",
+  "v": "=Atribuicao_TIR!$G$128"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F123",
+  "v": "=$H$30*$C$13*E123"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G123",
+  "v": "=$H$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H123",
+  "v": "=($C$15*(0+F123)/2+$C$16*(0+G123)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I123",
+  "v": "=$H$32*($C$18-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J123",
+  "v": "=D123+(F123-0)+(G123-0)-H123+I123"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K123",
+  "v": "=$H$29*MAX(0,J123+$C$12*0)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L123",
+  "v": "=0+K123/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M123",
+  "v": "=(1-$H$29)*MAX(0,J123)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N123",
+  "v": "=M123+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B124",
+  "v": "=Returns!G17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C124",
+  "v": 2028
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D124",
+  "v": "=Atribuicao_TIR!$G$123"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E124",
+  "v": "=Atribuicao_TIR!$G$129"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F124",
+  "v": "=$H$30*$C$13*E124"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G124",
+  "v": "=$H$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H124",
+  "v": "=($C$15*(F123+F124)/2+$C$16*(G123+G124)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I124",
+  "v": "=$H$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J124",
+  "v": "=D124+(F124-F123)+(G124-G123)-H124+I124"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K124",
+  "v": "=$H$29*MAX(0,J124+$C$12*L123)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L124",
+  "v": "=L123+K124/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M124",
+  "v": "=(1-$H$29)*MAX(0,J124)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N124",
+  "v": "=M124+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B125",
+  "v": "=Returns!H17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C125",
+  "v": 2029
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D125",
+  "v": "=Atribuicao_TIR!$G$124"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E125",
+  "v": "=Atribuicao_TIR!$G$130"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F125",
+  "v": "=$H$30*$C$13*E125"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G125",
+  "v": "=$H$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H125",
+  "v": "=($C$15*(F124+F125)/2+$C$16*(G124+G125)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I125",
+  "v": "=$H$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J125",
+  "v": "=D125+(F125-F124)+(G125-G124)-H125+I125"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K125",
+  "v": "=$H$29*MAX(0,J125+$C$12*L124)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L125",
+  "v": "=L124+K125/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M125",
+  "v": "=(1-$H$29)*MAX(0,J125)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N125",
+  "v": "=M125+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B126",
+  "v": "=Returns!I17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C126",
+  "v": 2030
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D126",
+  "v": "=Atribuicao_TIR!$G$125"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E126",
+  "v": "=Atribuicao_TIR!$G$131"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F126",
+  "v": "=$H$30*$C$13*E126"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G126",
+  "v": "=$H$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H126",
+  "v": "=($C$15*(F125+F126)/2+$C$16*(G125+G126)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I126",
+  "v": "=$H$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J126",
+  "v": "=D126+(F126-F125)+(G126-G125)-H126+I126"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K126",
+  "v": "=$H$29*MAX(0,J126+$C$12*L125)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L126",
+  "v": "=L125+K126/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M126",
+  "v": "=(1-$H$29)*MAX(0,J126)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N126",
+  "v": "=M126+0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B127",
+  "v": "=Returns!J17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C127",
+  "v": 2031
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D127",
+  "v": "=Atribuicao_TIR!$G$126"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E127",
+  "v": "=Atribuicao_TIR!$G$132"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F127",
+  "v": "=$H$30*$C$13*E127"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G127",
+  "v": "=$H$31*$C$17"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H127",
+  "v": "=($C$15*(F126+F127)/2+$C$16*(G126+G127)/2)*(1-$C$20)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "I127",
+  "v": "=$H$32*(0-$C$18*$C$19*(1-$C$20))"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "J127",
+  "v": "=D127+(F127-F126)+(G127-G126)-H127+I127"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "K127",
+  "v": "=$H$29*MAX(0,J127+$C$12*L126)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "L127",
+  "v": "=L126+K127/$C$4"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "M127",
+  "v": "=(1-$H$29)*MAX(0,J127)*$C$21"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N127",
+  "v": "=M127+$N$128"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B128",
+  "v": "Valor de saída ao fundo = s × [m_out × (EBITDA + adquirido) − dívida líquida − cessão − BNDES − caixa distribuído]"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N128",
+  "v": "=$C$21*($C$22*($C$23+L127)-$C$24-F127-G127-$H$32*$C$18)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B129",
+  "v": "TIR do fundo"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N129",
+  "v": "=XIRR(N122:N127,B122:B127)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B130",
+  "v": "MOIC"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "N130",
+  "v": "=(SUM(M123:M127)+N128)/$C$25"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H33",
+  "v": "=N129"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H34",
+  "v": "=N130"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H35",
+  "v": "=H33-$C$33"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "H36",
+  "v": "=H33-Atribuicao_TIR!$D$9"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!E17",
+  "dst": "Teses_v2!B122:B127"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Teses_v2!D123:N128"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Teses_v2!N122"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Teses_v2!N129"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F15",
+  "dst": "Teses_v2!N130"
+ },
+ {
+  "op": "bold",
+  "sheet": "Teses_v2",
+  "rng": "B120"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C37",
+  "v": "=ROUND(C33-Atribuicao_TIR!G9,6)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B139",
+  "v": "Escada da T3 por fonte: base → + dividendo incremental → − alavancagem na saída (= T3)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B140",
+  "v": "Data"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C140",
+  "v": "Base com as distribuições da T3"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B141",
+  "v": "=B42"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C141",
+  "v": "=N42"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B142",
+  "v": "=B43"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C142",
+  "v": "=M107"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B143",
+  "v": "=B44"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C143",
+  "v": "=M108"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B144",
+  "v": "=B45"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C144",
+  "v": "=M109"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B145",
+  "v": "=B46"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C145",
+  "v": "=M110"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B146",
+  "v": "=B47"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C146",
+  "v": "=M111+N48"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B147",
+  "v": "TIR do estágio"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C147",
+  "v": "=XIRR(C141:C146,B141:B146)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B148",
+  "v": "T3: dividendo incremental (p.p.)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C148",
+  "v": "=C147-C33"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B149",
+  "v": "T3: alavancagem / (desalavancagem) na saída (p.p.)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C149",
+  "v": "=G33-C147"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B150",
+  "v": "R$ mm: dividendos adicionais ao fundo"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C150",
+  "v": "=SUM(M107:M111)-SUM(M43:M47)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B151",
+  "v": "R$ mm: redução do valor de saída ao fundo"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C151",
+  "v": "=N112-N48"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B154",
+  "v": "Matriz final de TIR por tese e fonte (p.p.)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B155",
+  "v": "Fonte"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C155",
+  "v": "Standalone"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D155",
+  "v": "T1 Crescimento"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E155",
+  "v": "T2 Margem"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F155",
+  "v": "T3 Capital"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G155",
+  "v": "Fundo com as teses"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B156",
+  "v": "Taxas e custo de entrada"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C156",
+  "v": "=Atribuicao_TIR!C85"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D156",
+  "v": "=Atribuicao_TIR!D85"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E156",
+  "v": "=Atribuicao_TIR!E85"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F156",
+  "v": "=0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G156",
+  "v": "=SUM(C156:F156)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B157",
+  "v": "Geração de EBITDA"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C157",
+  "v": "=Atribuicao_TIR!C86"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D157",
+  "v": "=Atribuicao_TIR!D86"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E157",
+  "v": "=Atribuicao_TIR!E86"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F157",
+  "v": "=0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G157",
+  "v": "=SUM(C157:F157)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B158",
+  "v": "Expansão de múltiplo"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C158",
+  "v": "=Atribuicao_TIR!C87"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D158",
+  "v": "=Atribuicao_TIR!D87"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E158",
+  "v": "=Atribuicao_TIR!E87"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F158",
+  "v": "=0"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G158",
+  "v": "=SUM(C158:F158)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B159",
+  "v": "Desalavancagem / (alavancagem)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C159",
+  "v": "=Atribuicao_TIR!C88"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D159",
+  "v": "=Atribuicao_TIR!D88"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E159",
+  "v": "=Atribuicao_TIR!E88"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F159",
+  "v": "=C149"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G159",
+  "v": "=SUM(C159:F159)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B160",
+  "v": "Dividendo incremental"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C160",
+  "v": "=Atribuicao_TIR!C89"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D160",
+  "v": "=Atribuicao_TIR!D89"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E160",
+  "v": "=Atribuicao_TIR!E89"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F160",
+  "v": "=C148"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G160",
+  "v": "=SUM(C160:F160)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B161",
+  "v": "TIR"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C161",
+  "v": "=SUM(C156:C160)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D161",
+  "v": "=SUM(D156:D160)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E161",
+  "v": "=SUM(E156:E160)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F161",
+  "v": "=SUM(F156:F160)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G161",
+  "v": "=SUM(G156:G160)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B162",
+  "v": "Incremental sobre o standalone (p.p.)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "G162",
+  "v": "=G161-C161"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B163",
+  "v": "Check: fundo com as teses − caso T3 (deve ser 0)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C163",
+  "v": "=ROUND(G161-G33,6)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "B166",
+  "v": "Sensibilidade: spread da cessão de recebíveis (entrada = C14)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C167",
+  "v": "spread ↓"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "D167",
+  "v": "=G33"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "E167",
+  "v": "=G36"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "F167",
+  "v": "TIR T3 (col. D) · incremental vs standalone (col. E)"
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C168",
+  "v": 0.0
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C169",
+  "v": 0.01
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C170",
+  "v": 0.02
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C171",
+  "v": 0.04
+ },
+ {
+  "op": "set",
+  "sheet": "Teses_v2",
+  "cell": "C172",
+  "v": 0.06
+ },
+ {
+  "op": "tablecol",
+  "sheet": "Teses_v2",
+  "rng": "C167:E172",
+  "colinput": "C14"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F15",
+  "dst": "Teses_v2!C4"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F15",
+  "dst": "Teses_v2!C11"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F15",
+  "dst": "Teses_v2!C22"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Teses_v2!C5"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Teses_v2!C7:C8"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Teses_v2!C10"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Teses_v2!C17:C18"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Teses_v2!C23:C25"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Scenarios!F10",
+  "dst": "Teses_v2!C6"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Scenarios!F10",
+  "dst": "Teses_v2!C9"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Scenarios!F10",
+  "dst": "Teses_v2!C12:C16"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Scenarios!F10",
+  "dst": "Teses_v2!C19:C21"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Teses_v2!C33:H33"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F15",
+  "dst": "Teses_v2!C34:H34"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Teses_v2!C35:H36"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!E17",
+  "dst": "Teses_v2!B141:B146"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Teses_v2!C141:C146"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Teses_v2!C147:C149"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!D36",
+  "dst": "Teses_v2!C150:C151"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Teses_v2!C156:G162"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Scenarios!F10",
+  "dst": "Teses_v2!C168:C172"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Teses_v2!D168:E172"
+ },
+ {
+  "op": "nfcopy",
+  "src": "Returns!F16",
+  "dst": "Teses_v2!D167:E167"
+ },
+ {
+  "op": "bold",
+  "sheet": "Teses_v2",
+  "rng": "B1"
+ },
+ {
+  "op": "bold",
+  "sheet": "Teses_v2",
+  "rng": "B28:H28"
+ },
+ {
+  "op": "bold",
+  "sheet": "Teses_v2",
+  "rng": "B139"
+ },
+ {
+  "op": "bold",
+  "sheet": "Teses_v2",
+  "rng": "B154"
+ },
+ {
+  "op": "bold",
+  "sheet": "Teses_v2",
+  "rng": "B155:G155"
+ },
+ {
+  "op": "bold",
+  "sheet": "Teses_v2",
+  "rng": "B166"
+ },
+ {
+  "op": "colw",
+  "sheet": "Teses_v2",
+  "col": "B",
+  "w": 74
+ },
+ {
+  "op": "colw",
+  "sheet": "Teses_v2",
+  "col": "C:N",
+  "w": 17
+ }
+]
